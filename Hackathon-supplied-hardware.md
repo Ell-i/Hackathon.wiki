@@ -1,4 +1,4 @@
-Every team receives the following hardware:
+Every team receives a set of hardware for developing their selected prototype. The list as of now is not final at all and is not yet approved.
 
 * [[Ell-i development board]]
 * A prototyping breadboard
@@ -14,7 +14,11 @@ Every team receives the following hardware:
   * 
 * a selection of integrated components
   * op amps
-  * 
+  * optoisolators
+* sensor modules
+  * humidity/pressure/temperature
+  * co/co2 sensor
+* a prototyping shield
 
 Some resources are available for use at the Hackathon site:
 
