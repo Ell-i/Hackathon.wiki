@@ -1,12 +1,18 @@
 Every team receives the following hardware:
 
-* Ell-i development board
-* A breadboard
+* [[Ell-i development board]]
+* A prototyping breadboard
 * 30cm x 40cm piece of board for project base
-* a selection of components:
+* a selection of discrete components:
   * resistors
   * condensators
   * inductors
   * small signal transistors
+* a selection of integrated components
   * op amps
   * 
+
+Some resources are available for use at the Hackathon site:
+
+* small screws
+* 
