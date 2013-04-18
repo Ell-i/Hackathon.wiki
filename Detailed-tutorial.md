@@ -28,4 +28,6 @@ Download the demo software from github, compile and transfer it to the Elduino d
 `cd package`<br>
 `make install`<br>
 
-* TADAAAAAA the led should blink a message to you.
+### TADAAAAAA
+
+The led should blink a message to you. If you cannot read the message, you can take a peek at the source. This might be a good idea anyhow, as the demo software example files are commented a bit more elaborately than normal.
