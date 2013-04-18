@@ -11,8 +11,9 @@ GCC is at the moment the only free to use unlimited C-compiler that compiles for
 GNU Make is a build automation system much like a project file on a GUI IDE compiler platform. Using make the builder can specify targets, which in turn are basically automatically generated shell scripts. Other make programs are good too but expect most of the Makefiles to follow GNU syntax.
 
 
-### Install OpenOCD
+### OpenOCD
 
+OpenOCD seems to be the tool of choice for JTAG/SWD debugging.
  
 ### FTDI programming cable
 
