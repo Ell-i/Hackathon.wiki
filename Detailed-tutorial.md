@@ -22,11 +22,11 @@ Connect the FTDI programmuing cable to USB on computer and SWD connector on Eldu
 ### Demo software and functional test
 Download the demo software from github, compile and transfer it to the Elduino development board:
 
-``
-
-untar the package
+`
+git get package
+untar package
 cd package
 make install
-``
+`
 
 * TADAAAAAA the led should blink a message to you.
