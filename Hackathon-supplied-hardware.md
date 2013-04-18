@@ -8,11 +8,14 @@ Every team receives the following hardware:
   * condensators
   * inductors
   * small signal transistors
+  * buttons
+  * leds
+  * potentiometers
+  * 
 * a selection of integrated components
   * op amps
   * 
 
 Some resources are available for use at the Hackathon site:
 
-* small screws
-* 
+* small screws, double-sided tape, insulating pvc tape, zip ties etc.
