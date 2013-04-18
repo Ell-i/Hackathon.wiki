@@ -4,8 +4,7 @@ This page aggregates pages related to the EIT/Ell-i Hackathon
   * Materials
   * Skills
 * [[Ell-i requirements]]
-  * Materials supplied to teams
-  * Documents supplied to teams
+  * [[Hackathon supplied hardware]]
+  * [[Documents supplied to teams]]
   * Tasks
 * [[EIT requirements]]
-
