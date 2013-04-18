@@ -1,7 +1,3 @@
-# Simple input
-
-## binary
-
 ### a simple ON/OFF switch or a button
 Connect THIS WAY (a pic of a debounced button). A button is usually connected between the input pin and logic ground and debounced connecting a small condensator in parallel. The switching event is in reality not that smooth, as the voltage may cross hysteresis border several times. Capacitor debouncing is the standard way of dealing with it but a software-only-debouncing is also doable. Read the pin state several times and process.
 
