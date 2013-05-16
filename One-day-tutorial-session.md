@@ -11,7 +11,7 @@ The tutorial consists of four parts: basics of Arduino, what Ell-i brings to Ard
 
 # Ell-i additions to Arduino
 
-* [[Ell-i Arduino + PoE development environment]]
+* [[Ellduino development environment]]
 
 # Relevant medium advanced electronics background
 
