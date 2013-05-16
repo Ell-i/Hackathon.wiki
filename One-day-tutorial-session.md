@@ -4,7 +4,7 @@ The tutorial consists of four parts: basics of Arduino, what Ell-i brings to Ard
 
 # Arduino basics
 
-[Arduino Development environment]
+[[Arduino Development environment]]
 [Atmel 8-bit AVR MCUs]
 [Prototyping with a breadboard]
 [Getting input from Sensors with an Arduino]
