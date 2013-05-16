@@ -4,25 +4,25 @@ The tutorial consists of four parts: basics of Arduino, what Ell-i brings to Ard
 
 # Arduino basics
 
-[[Arduino Development environment]]
-[Atmel 8-bit AVR MCUs]
-[Prototyping with a breadboard]
-[Getting input from Sensors with an Arduino]
+* [[Arduino Development environment]]
+* [[Atmel 8-bit AVR MCUs]]
+* [[Prototyping with a breadboard]]
+* [[Getting input from Sensors with an Arduino]]
 
 # Ell-i additions to Arduino
 
-[Ell-i Arduino + PoE development environment]
+* [[Ell-i Arduino + PoE development environment]]
 
 # Relevant medium advanced electronics background
 
-[Isolation and multi-voltage design]
-[Inspecting voltage, current, and PWM signals with an oscilloscope]
-[Designing a simple SMPS buck converter]
+* [[Isolation and multi-voltage design]]
+* [[Inspecting voltage, current, and PWM signals with an oscilloscope]]
+* [[Designing a simple SMPS buck converter]]
 
 # Building an actual PoE-based LED driver
 
-[LED driver SMPS buck converter components]
-[Assembling a basic LED driver]
-[Forward PWM control software]
-[Feedback loop hardware and software]
-[Final testing]
+* [[LED driver SMPS buck converter components]]
+* [[Assembling a basic LED driver]]
+* [[Forward PWM control software]]
+* [[Feedback loop hardware and software]]
+* [[Final testing]]
