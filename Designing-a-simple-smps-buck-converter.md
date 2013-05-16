@@ -18,6 +18,12 @@ Actually getting the control signal to switch the switching element on and off m
 
 ![Buck converter with N-fet driver](conceptual-buck-converter-with-n-fet-driver.png)
 
+Using Power over Ethernet the input voltage may be as high as 50 Volts. This requires a slight modification, the driving N-type FET now drives a resistor divider that protects the actual switching P-type FET from too high potential difference between the Gate and Source.
+
+![Buck converter with a resistor divider and N-fet driver](conceptual-buck-converter-with-a-resistor-divider-and-n-fet.png)
+
+![Buck converter with N-fet driver](conceptual-buck-converter-with-n-fet-driver.png)
+
 # Component selection
 
 The good people at several component manufacturers produce excellent learning material published on the web. In this tutorial, we are basing on a [Microchip](http://www.microchip.com) originated document: [Buck Converter Design Example Web seminar](http://simonthenerd.com/files/smps/SMPSBuckDesign_031809.pdf). These concept documents, the product data sheets and application notes are generally of very excellent quality and provide good learning platform for all skill levels.
