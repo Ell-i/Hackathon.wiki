@@ -39,12 +39,12 @@ The good people at several component manufacturers produce excellent learning ma
 
 We have selected following components for this tutorial:
 
-The actual buck components
+Buck components
 * IRF9610 P channel power MOSFET
 * XXXXXX  Schottky diode
 * 330uH   Inductor
 
-The driving circuit components
+Driving circuit components
 * BS107   N channel small signal mosfet
 * 1kohm   Resistor
 * 2kohm   Resistor
