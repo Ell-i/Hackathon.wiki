@@ -2,9 +2,19 @@ Basic concepts of the simplest switch mode power supply - buck converter
 
 # Components and layout
 
-A buck converter consists of three components: a switch, a diode and an inductor. The switch is usually a FET type transistor but it may be any device that allows external binary control of current flow. The diode is normally a Schottky type diode but most normal current-carrying type diodes will do. The inductor most usually is a coil wound over a ferrite core, but may well be air-cored or so short as to consist of just a loop of wire.
+A buck converter consists of three components: a switching element, a diode and an inductor. The switching element is usually a FET type transistor but it may be any device that allows external binary control of current flow. The diode is normally a Schottky type diode but most normal current-carrying type diodes will do. The inductor most usually is a coil wound over a ferrite core, but may well be air-cored or so short as to consist of just a loop of wire.
 
 ![Buck converter concept illustrated](conceptual-simple-buck-converter.png)
+
+# How a buck converter works
+
+The switch is rapidly switched on and off in a controlled manner. When conducting, the current through the inductor rises and when switched off the current falls. The inductor basically resists change of current, so current will not immediately rush in at the on-switching moment and respectively some current will continue to flow after off-switching moment.
+
+# Controlling the switching element
+
+The switching element is controlled by a single PWM signal. Normally frequenty of the control signal is stable and the duty cycle is varied. This is the type of control used in the tutorial session as the Ellduino microcontroller has register controlled PWM modulator.
+
+Actually getting the control signal to switch the switching element on and off may pose a problem. The switching element may be at a high voltage potential compared to the controller. The switching element may need tens of volts to switch on or off. 
 
 # Component selection
 
