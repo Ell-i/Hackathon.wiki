@@ -16,13 +16,17 @@ The switching element is controlled by a single PWM signal. Normally frequenty o
 
 Actually getting the control signal to switch the switching element on and off may pose a problem. The switching element may be at a high voltage potential compared to the controller. The switching element may need tens of volts to switch on or off. If the switching element is a P-type FET and voltage differences are small, using a small N-type FET may just be the ticket.
 
-![Buck converter with N-fet driver](conceptual-buck-converter-with-n-fet-driver.png)
+![Conceptual buck converter with N-fet driver](conceptual-buck-converter-with-n-fet-driver.png)
 
 Using Power over Ethernet the input voltage may be as high as 50 Volts. This requires a slight modification, the driving N-type FET now drives a resistor divider that protects the actual switching P-type FET from too high potential difference between the Gate and Source.
 
-![Buck converter with a resistor divider and N-fet driver](conceptual-buck-converter-with-a-resistor-divider-and-n-fet.png)
+![Conceptual buck converter with a resistor divider and N-fet driver](conceptual-buck-converter-with-a-resistor-divider-and-n-fet.png)
 
-![Buck converter with N-fet driver](conceptual-buck-converter-with-n-fet-driver.png)
+# Controlling output ripple
+
+Any switch mode power supply will have ripple in its output. Some loads do not care about it while some do. A LED will happily live with high ripple, but the cable from the buck to the LED may act as an a transmitter antenna radiating electromagnetic noise. As a standard practice, a parallel capacitor is added. 
+
+![Conceptual buck converter final illustration](conceptual-buck-converter-final.png)
 
 # Component selection
 
