@@ -4,4 +4,8 @@ In a most typical case, an [Arduino Shield](http://arduino.cc/en/Main/ArduinoShi
 
 ![Basic Ellduino setting](Basic-Ellduino.png)
 
-Figure 1: Basic Ellduino setting
+_Figure 1: Basic Ellduino setting_
+
+In the setting of Figure 1, the Ellduino board is connected with a single Ethernet cable to the PoE power injector.  This cable carries both electric power (currently up to some 60 Watts) and digital data.  According to the PoE standards, the cable may be up to 100 meters long.  Hence, the Ellduino board (and any other Ell-i node) may be placed quite far from the PoE switch, hub, or power injector.
+
+Building a new Ell-i application usually involves both hardware and software development.  The first round of any hardware development typically takes places on a breadboard, either as a separate one as shown in Figure 1, or on a smaller breadboard glued to an Arduino prototyping shield.  The successive rounds may then involve soldering the prototype on a prototyping shield, TBD
