@@ -1,3 +1,3 @@
 
 
-[[Elduino development board]]
+[[Ellduino development board]]
