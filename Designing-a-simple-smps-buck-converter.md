@@ -16,6 +16,8 @@ The switching element is controlled by a single PWM signal. Normally frequenty o
 
 Actually getting the control signal to switch the switching element on and off may pose a problem. The switching element may be at a high voltage potential compared to the controller. The switching element may need tens of volts to switch on or off. If the switching element is a P-type FET and voltage differences are small, using a small N-type FET may just be the ticket.
 
+![Buck converter with N-fet driver](conceptual-buck-converter-with-n-fet-driver.png)
+
 # Component selection
 
 The good people at several component manufacturers produce excellent learning material published on the web. In this tutorial, we are basing on a [Microchip](http://www.microchip.com) originated document: [Buck Converter Design Example Web seminar](http://simonthenerd.com/files/smps/SMPSBuckDesign_031809.pdf). These concept documents, the product data sheets and application notes are generally of very excellent quality and provide good learning platform for all skill levels.
