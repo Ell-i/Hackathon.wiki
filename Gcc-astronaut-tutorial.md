@@ -7,7 +7,7 @@ If you want to go beyond the [Arduino IDE](http://arduino.cc/en/main/software) e
 * Test the connection with [[stm32flash]].
 * Install the demo software
 ** Download the package from [here](TBD)
-** ``git clone TBD``
-** ``cd TBD``
-** ``make install``
+    * ``git clone TBD``
+    * ``cd TBD``
+    * ``make install``
 * TADAAAAAA.  The TBD led should blink a message to you.
