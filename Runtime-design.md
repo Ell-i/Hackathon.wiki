@@ -82,6 +82,37 @@ TBD
 ```
 This may be compared to the corresponding unoptimised piece of code:
 ```
-TBD
-```
+	.bss
+	.align	2
+	.set	.LANCHOR0,. + 0                 // Create an anchor symbol
+        ....
+SystemCoreClock:  
+	.space	4                               // Reserve 4 zero (BSS) bytes for SystemCoreClock
+Serial:
+	.space	4                               // Reserve 4 zero (BSS) bytes for the Serial object
 
+
+.L5:
+	.word	.LANCHOR0                       // Constant pointing to .LANCHOR0 anchor symbol
+
+_Z5setupv:
+	push	{r3, lr}
+	ldr	r0, .L5                          // Address of the label L5
+	mov	r1, #150                         // 9600 / 6
+	add	r0, r0, #4                       // Get the address of Serial
+	lsl	r1, r1, #6                       // 15 * 6 = 9600
+	bl	_ZN17UnoptimisedSerial5beginEi
+	pop	{r3, pc}
+
+.L2:
+	.word	.LANCHOR0                       // Another constant pointing to .LANCHOR0
+
+_ZN17UnoptimisedSerial5beginEi:
+	ldr	r3, .L2                         // Load .L2 address
+	push	{r4, lr}
+	ldr	r4, [r0]                        // Load address Serial->BSS
+	ldr	r0, [r3]                        // Load SystemCoreClock
+	bl	__aeabi_uidiv                   // Compute SystemCoreClock / 9600
+	str	r0, [r4]                        // Store at *(Serial->BSS)
+	pop	{r4, pc}
+```
