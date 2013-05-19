@@ -34,6 +34,32 @@ Looking at the situation slightly more abstractly, the current use of macros may
 
 ## Runtime hardware access
 
+In Wiring, one central idea is to insulate the programmer from the register-level hardware access with suitable abstractions.  Traditionally, in Arduino, Wiring and libmaple this is mainly accomplished with typical C functions or C++ methods.  The generated machine code is relatively inefficient: each function call moves the arguments to the parameter registers in the MCU core, the call itself pushes the PC to the stack, the function itself first executes its preamble, then typically converts the parameter values into ones that are directly suitable for the peripheral registers, and modifies the peripheral registers accordingly.  However, in the typical case where the function or method arguments are mainly constant values, it would be possible to compute how the peripheral registers need to be modified at compile time, thereby generating much faster and usually also more compact code.
+
+In the Ell-i runtime, the goal is to make such optimisations possible.  For that, most of the Wiring API functions are defined as inline functions in header files instead of being defined in separate source files.  When (some of) the parameters are constant, this allows the compiler first to generate a [partially applied](http://en.wikipedia.org/wiki/Partial_application) function, then inline the function, and to use [constant folding](http://en.wikipedia.org/wiki/Constant_folding) to optimise the code.  As a result, often the generated code is *both* faster *and* smaller than what would have been with a function call.  In some cases the code size may grow a little bit, but the execution time usually drops by a roughly factor of two.
+
+With objects and methods, such as [``Serial``](http://wiring.org.co/reference/Serial.html) and [``Serial.begin(...)``](http://wiring.org.co/reference/Serial_begin_.html), the situation becomes slightly more complex.  The ``Serial`` object itself is a statically created object, which in C++11 may be created and initialised at compile time.  (With earlier C++ versions only PODs may be initialised at compile time.)  Furthermore, if the object itself contains ``const`` pointers to the actual registers, with sufficiently aggressive constant propagation, the compiler may be able to optimise away the whole object and directly assemble code that writes to the right hardware register.  
+
+### A ``Serial.begin(9600)`` constant propagation example
+
+Let us consider the example of aggressively optimising the following initialisation statement:
+```
+  Serial.begin(9600);
+```
+(Note that since this is an initialisation statement, our long term goal is to replace it with a declarative approach, using the above mentioned domain specific initialisation language.  However, before we get there, it is very instructive to consider how this statement may be optimised using the standard compiler optimisations.)
+
+To begin with, let's consider the following, partial ``Serial`` class and object definitions:
+```
+class SerialClass {
+private:
+  uint32_t *const BRR;  // Baud rate register address
+public:
+  constexpr SerialClass(uint32_t *brr, ...) : BRR(brr), ... {}
+}
+
+const SerialClass Serial(&USART1->BRR, ...);
+```
+
+Declaring the constructor as ``constexpr``
 
 
-## Constant propagation
