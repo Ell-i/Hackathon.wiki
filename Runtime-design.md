@@ -78,7 +78,26 @@ setup() {
 
 Now, as the compiler knows that ``Serial.BRR`` is constant pointer and as the method may be inlined, the compiler may generate a direct assignment.  As a consequence, the compiler is able to generate the following highly optimised code:
 ```
-TBD
+	.bss
+	.set	.LANCHOR0,. + 0
+SystemCoreClock:
+	.space	4                               // 
+
+.L2:                                         
+	.word	.LANCHOR0                      // Constant pointing to LANCHOR0
+	.word	19158648                       // 0x12345678
+
+_Z5setupv:
+	push	{r3, lr}
+	ldr	r3, .L2                        // Load L2 address
+	mov	r1, #150                       // 9600 / 6 = 150
+	ldr	r0, [r3]                       // SystemCoreClock
+	lsl	r1, r1, #6                     // 150 * 6 = 9600
+	bl	__aeabi_uidiv                  // Compute SystemCoreClock / 9600
+	ldr	r3, .L2+4                      // Load address 0x12345678
+	str	r0, [r3]                       // Store computed value
+	pop	{r3, pc}
+
 ```
 This may be compared to the corresponding unoptimised piece of code:
 ```
@@ -98,9 +117,9 @@ Serial:
 _Z5setupv:
 	push	{r3, lr}
 	ldr	r0, .L5                          // Address of the label L5
-	mov	r1, #150                         // 9600 / 6
+	mov	r1, #150                         // 9600 / 6 = 150
 	add	r0, r0, #4                       // Get the address of Serial
-	lsl	r1, r1, #6                       // 15 * 6 = 9600
+	lsl	r1, r1, #6                       // 150 * 6 = 9600
 	bl	_ZN17UnoptimisedSerial5beginEi
 	pop	{r3, pc}
 
@@ -116,3 +135,6 @@ _ZN17UnoptimisedSerial5beginEi:
 	str	r0, [r4]                        // Store at *(Serial->BSS)
 	pop	{r4, pc}
 ```
+In this example, the optimised ``setup()`` function is 10 instructions long, while the unoptimised one is 7 instructions long.  However, the unoptimised one calls another function, ``UnoptimisedSerial.begin()`` which  is another 7 instructions long.  Additionally, the unoptimised one has a static constructor (not shown) which is another 4 instructions long, an entry in the start time constructor table (another 4 bytes), and an instance of the Serial object (4 bytes).  Hence, if there is only one call to ``begin()``, the optimised version not only executes much faster but also about 20 bytes of flash and 4 bytes of RAM.  Even if begin() were called twice, the optimised code would still consume less memory.
+
+Overall, in a typical case inlining, partially applied functions and aggressive constant propagation generates much more efficient code, and as can be seen from the example, often also smaller code.
