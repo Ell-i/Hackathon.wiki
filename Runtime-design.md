@@ -52,14 +52,36 @@ To begin with, let's consider the following, partial ``Serial`` class and object
 ```
 class SerialClass {
 private:
-  uint32_t *const BRR;  // Baud rate register address
+  volatile uint32_t *const BRR;  // Baud rate register address
 public:
   constexpr SerialClass(uint32_t *brr, ...) : BRR(brr), ... {}
+  void begin(int bauds) const;
 }
 
 const SerialClass Serial(&USART1->BRR, ...);
 ```
 
-Declaring the constructor as ``constexpr``
+Declaring the constructor as ``constexpr`` allows the compiler to evaluate the constructor fully during compile time, and to assemble both the memory layout and the initial instance variable values for the object.  Furthermore, as the ``BRR`` is defined as a constant pointer (to a volatile value), the compiler knows that its value cannot change during the program execution, and therefore it may optimise any use of the pointer into a direct access to the pointer memory location.
 
+Let's now consider the following simplified definition of the ``begin(...)`` method and a call to it:
+
+```
+inline SerialClass::begin(int bauds) {
+   ...
+   *BRR = SystemCoreClock / bauds;
+}
+...
+setup() {
+   Serial.begin(9600);
+}
+```
+
+Now, as the compiler knows that ``Serial.BRR`` is constant pointer and as the method may be inlined, the compiler may generate a direct assignment.  As a consequence, the compiler is able to generate the following highly optimised code:
+```
+TBD
+```
+This may be compared to the corresponding unoptimised piece of code:
+```
+TBD
+```
 
