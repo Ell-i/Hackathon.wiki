@@ -4,6 +4,9 @@
 * Cleanup of the hardware/arduino/sam folder -- Pekka
 * Compile Mac OS X, Windows and Linux binaries of the Ell-i Arduino IDE  -- Pekka & Kamesh
 
+### Sensor shields
+* Final design & soldering -- Eero & Teemu
+
 ### Sensor libraries
 * Verify that the existing sensor Arduino C++ sketches work on Arduino Uno -- Teemu
     * Verify that the sketches compile on Arduino Due -- Teemu
@@ -28,7 +31,6 @@
 * [[Prototyping with a breadboard]] -- Teemu
 * [[Isolation and multi-voltage design]] -- Teemu
 * [[Inspecting voltage, current, and PWM signals with an oscilloscope]] -- Teemu
-
 * [[LED driver SMPS buck converter components]] -- Pekka
 * [[Assembling a basic LED driver]] -- Teemu
 * [[Forward PWM control software]] -- Pekka 
