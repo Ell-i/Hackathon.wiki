@@ -7,6 +7,10 @@ The tutorial consists of four parts: basics of Arduino, what Ell-i brings to Ard
 * [[Arduino Development environment]]
 * [[Atmel 8-bit AVR MCUs]]
 * [[Prototyping with a breadboard]]
+* Sensors used in the tutorial
+   * [[DS18B22 Temperature sensor]]
+   * [[DHT22 Humidity sensor]]
+   * [[HC-SR04 Ultrasound]]
 * [[Getting input from Sensors with an Arduino]]
 
 # Ell-i additions to Arduino
