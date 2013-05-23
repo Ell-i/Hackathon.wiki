@@ -2,7 +2,7 @@
 
 ## Software versions
 
-* [Ell-i version](TBD)
+* [Ell-i version](https://github.com/Ell-i/stm32flash)
 * [Gitorius version](https://gitorious.org/stm32flash)
 * [Google Code version](http://code.google.com/p/stm32flash/)
 
