@@ -23,7 +23,7 @@ Small signals can be hard to measure if not preprocessed. Some standard methods 
 ## [[Arduino advanced analogue output]]
 
 # IO circuits, buses
-## [SPI](Electronics SPI bus)
+## [[SPI]]
 ## [[I2C]]
 ## [[CANBus]]
 ## [[I2S]]
