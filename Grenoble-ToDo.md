@@ -32,10 +32,12 @@
 * [[Isolation and multi-voltage design]] -- Teemu
 * [[Inspecting voltage, current, and PWM signals with an oscilloscope]] -- Teemu
 * **DONE** [[LED driver SMPS buck converter components]] -- Pekka
-* [[Assembling a basic LED driver]] -- Teemu
-* **DONE** [[Forward control PWM software]] (tested on STM32F0 discovery board)
-* [[Feedback loop hardware and software]] --Teemu & Pekka
-* [[Final testing]] -- Teemu & Pekka
+  * Still need schematics
+* [[LED driver basic assembly]] -- Teemu
+* **DONE** [[LED driver forward control PWM]] (tested on STM32F0 discovery board)
+* **DONE** [[LED driver feedback loop]] (tested on STM32F0 discovery board)
+  * Still need schematics
+* [[LED driver final testing]] -- Teemu & Pekka
 
 ### Slideware
 * Pekka's slides -- Pekka
