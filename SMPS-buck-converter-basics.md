@@ -1,4 +1,4 @@
-Basic concepts of the simplest switch mode power supply - buck converter
+Basic concepts of the simplest Switching Mode Power Supply (SMPS) --- a buck converter
 
 # Components and layout
 
