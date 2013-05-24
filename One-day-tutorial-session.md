@@ -6,11 +6,11 @@ The tutorial consists of four parts: basics of Arduino, what Ell-i brings to Ard
 
 * [[Arduino Development environment]]
 * [[Arduino Atmel 8-bit AVR MCUs]]
-* [[Prototyping with a breadboard]]
+* [[Arduino prototyping with a breadboard]]
 * Sensors used in the tutorial
-   * [[DS18B22 Temperature sensor]]
-   * [[DHT22 Humidity sensor]]
-   * [[HC-SR04 Ultrasound]]
+   * [[Components DS18B22 Temperature sensor]]
+   * [[Components DHT22 Humidity sensor]]
+   * [[Components HC-SR04 Ultrasound]]
 * [[Arduino getting input from Sensors]]
 
 # Ell-i additions to Arduino
@@ -19,8 +19,8 @@ The tutorial consists of four parts: basics of Arduino, what Ell-i brings to Ard
 
 # Relevant medium advanced electronics background
 
-* [[Isolation and multi-voltage design]]
-* [[Inspecting voltage, current, and PWM signals with an oscilloscope]]
+* [[Electronics isolation and multi-voltage design]]
+* [[Electronics oscilloscope measurements]]
 * [[SMPS buck converter basics]]
 
 # Building an actual PoE-based LED driver
