@@ -8,3 +8,5 @@ In the example LED driver, the following components are used:
 * 1k and 2k resistors
 * 0.1 Ohm or 1.0 Ohm resistor for current measurement
 * 100 kOhm resistor and 100 pF capacitor for the low-pass filter
+
+Need a schematics figure here.
