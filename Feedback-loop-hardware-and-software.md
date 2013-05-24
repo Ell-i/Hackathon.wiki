@@ -5,19 +5,19 @@ The capacitor in the low pass filter has been chosen to be relatively large (100
 The ADC value is simply read in the ``loop``, and if it above a threshold, the PWM is cut off.
 
 ```
-static const int PWM = 5;
-static const int ADC = A0;
+static const int PWM_PIN = 5;
+static const int ADC_PIN = A0;
 static const int VOLTAGE_DROP_TRESHOLD = 20; // About 300 mA at 3.3V voltage and 8-bit resolution
 
 void setup() {
-   setPWMFrequency(PWM, 50000, 8);  // 50 kHz frequency, 8 bits resolution
-   analogWrite(PWM, 12);            // 5% duty cycle
+   setPWMFrequency(PWM_PIN, 50000, 8);  // 50 kHz frequency, 8 bits resolution
+   analogWrite(PWM_PIN, 12);            // 5% duty cycle
 }
 
 void loop() {
-   int voltage_drop = analogRead(ADC);
+   int voltage_drop = analogRead(ADC_PIN);
    if (voltage_drop > VOLTAGE_DROP_TRESHOLD) {
-       analogWrite(PWM, 0);         // Shut down the PWM signal
+       analogWrite(PWM_PIN, 0);         // Shut down the PWM signal
    }
 }
 ```
