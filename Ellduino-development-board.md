@@ -5,4 +5,4 @@ The Ell-i Ellduino development board has the following main components:
 * [[ENC28J60]] 10BaseT Ethernet chip.
 * [Power-over-Ethernet](http://en.wikipedia.org/wiki/Power_over_Ethernet) interface with a connector to interfacing directly with it.
 * [[Serial programming interface]], directly usable with an FTDI 3.3V serial cable and [[stm32flash]].
-* [Arduino Due](http://arduino.cc/en/Main/ArduinoBoardDue) shield-compatible [[Expansion headers]].
+* [Arduino Due](http://arduino.cc/en/Main/ArduinoBoardDue) shield-compatible [Expansion headers](Ellduino expansion headers).
