@@ -31,7 +31,7 @@
 * [[Prototyping with a breadboard]] -- Teemu
 * [[Isolation and multi-voltage design]] -- Teemu
 * [[Inspecting voltage, current, and PWM signals with an oscilloscope]] -- Teemu
-* [[LED driver SMPS buck converter components]] -- Pekka
+* **DONE** [[LED driver SMPS buck converter components]] -- Pekka
 * [[Assembling a basic LED driver]] -- Teemu
 * [[Forward PWM control software]] -- Pekka 
 * [[Feedback loop hardware and software]] --Teemu & Pekka
