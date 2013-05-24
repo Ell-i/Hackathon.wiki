@@ -21,7 +21,7 @@ The tutorial consists of four parts: basics of Arduino, what Ell-i brings to Ard
 
 * [[Isolation and multi-voltage design]]
 * [[Inspecting voltage, current, and PWM signals with an oscilloscope]]
-* [[Designing a simple SMPS buck converter]]
+* [[SMPS buck converter basics]]
 
 # Building an actual PoE-based LED driver
 
