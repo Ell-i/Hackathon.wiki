@@ -5,3 +5,6 @@ In the example LED driver, the following components are used:
 * Coil Bourns [RLB0914-331KL](http://www.bourns.com/pdfs/rlb.pdf), 330uH 0.6A, [Conrad 447213](http://www.conrad.com/ce/en/product/447213/)
 * Vishay [MBR1100](http://www.vishay.com/docs/93438/vsmbr1100.pdf) Schottky diode [DO-204 package](http://en.wikipedia.org/wiki/DO-204), [Conrad 163680](http://www.conrad.com/ce/en/product/163680)
 * Vishay [2222 136 69479](http://www.vishay.com/docs/28321/136rvi.pdf) Radial low ESR EL cap. 47uF 100V [Conrad 446206](http://www.conrad.com/ce/en/product/446206)
+* 1k and 2k resistors
+* 0.1 Ohm or 1.0 Ohm resistor for current measurement
+* 100 kOhm resistor and 100 pF capacitor for the low-pass filter
