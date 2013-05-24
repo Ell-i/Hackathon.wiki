@@ -33,7 +33,7 @@
 * [[Inspecting voltage, current, and PWM signals with an oscilloscope]] -- Teemu
 * **DONE** [[LED driver SMPS buck converter components]] -- Pekka
 * [[Assembling a basic LED driver]] -- Teemu
-* [[Forward PWM control software]] -- Pekka 
+* [[Forward control PWM software]] -- Pekka 
 * [[Feedback loop hardware and software]] --Teemu & Pekka
 * [[Final testing]] -- Teemu & Pekka
 
@@ -42,4 +42,3 @@
 * Teemu's slides -- Teemu & Pekka
 * Review of Matti's slides -- Pekka
 * Review of everyone's slides -- Kamesh
-
