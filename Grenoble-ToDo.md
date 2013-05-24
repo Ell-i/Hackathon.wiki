@@ -27,10 +27,10 @@
 
 ### Wiki
 * [[Arduino Development environment]] -- Kamesh
-* [[Atmel 8-bit AVR MCUs]] -- Matti
+* [[Arduino Atmel 8-bit AVR MCUs]] -- Matti
 * [[Prototyping with a breadboard]] -- Teemu
-* [[Isolation and multi-voltage design]] -- Teemu
-* [[Inspecting voltage, current, and PWM signals with an oscilloscope]] -- Teemu
+* [[Electronics isolation and multi-voltage design]] -- Teemu
+* [[Electronics oscilloscope measurements]] -- Teemu
 * **DONE** [[LED driver SMPS buck converter components]] -- Pekka
   * Still need schematics
 * [[LED driver basic assembly]] -- Teemu
