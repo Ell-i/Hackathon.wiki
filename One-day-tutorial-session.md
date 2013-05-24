@@ -27,6 +27,6 @@ The tutorial consists of four parts: basics of Arduino, what Ell-i brings to Ard
 
 * [[LED driver SMPS buck converter components]]
 * [[Assembling a basic LED driver]]
-* [[Forward PWM control software]]
+* [[Forward control PWM software]]
 * [[Feedback loop hardware and software]]
 * [[Final testing]]
