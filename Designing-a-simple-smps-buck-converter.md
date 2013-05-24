@@ -37,17 +37,4 @@ The good people at several component manufacturers produce excellent learning ma
 
 # Preselected components
 
-We have selected following components for this tutorial:
-
-Buck components
-* IRF9610 P channel power MOSFET
-* XXXXXX  Schottky diode
-* 330uH   Inductor
-
-Driving circuit components
-* BS107   N channel small signal mosfet
-* 1kohm   Resistor
-* 2kohm   Resistor
-
-Noise suppression
-* 4,7uF   Capacitor
+The [[LED-driver-SMPS-buck-converter-components]] are listed separately.
