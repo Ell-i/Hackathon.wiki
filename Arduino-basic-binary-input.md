@@ -3,7 +3,7 @@ Connect THIS WAY (a pic of a debounced button). A button is usually connected be
 
 ### Digital logic-level input from other devices
 
-As the [Ellduino development board]] is mostly a 3,3V it may be necessary to do some logic level voltage transfers when connecting external circuits. Identify the operating voltage levels for 0 and 1 input. Most common foreign voltages are 5V CMOS logic, which can be dealt with using a level transfer circuit or a simple resistor divider like so. (a pic of the two)
+As the [[Ellduino development board]] is mostly a 3,3V it may be necessary to do some logic level voltage transfers when connecting external circuits. Identify the operating voltage levels for 0 and 1 input. Most common foreign voltages are 5V CMOS logic, which can be dealt with using a level transfer circuit or a simple resistor divider like so. (a pic of the two)
 
 ### Pulse-input or other timing critical input
 
