@@ -10,7 +10,6 @@ This pin was selected in order to have an independent Timer/Counter channel, the
 static const int PWM = 5;
 
 setup() {
-   pinMode(OUTPUT, PWM);
    setPWMFrequency(PWM, 50000, 8);  // 50 kHz frequency, 8 bits resolution
 }
 
@@ -19,11 +18,11 @@ setup() {
  */ 
 loop() {
    for (int i = 0; i < 26; i++) {
-      analogOutput(PWM, i);
+      analogWrite(PWM, i);
       delay(10);
    }
-   for (int = 26; i > 0; i--) {
-      analogOutput(PWM, i);
+   for (int i = 26; i > 0; i--) {
+      analogWrite(PWM, i);
       delay(10);
    }
 }
