@@ -1,3 +1,3 @@
 * [[Hackathon supplied hardware]]
-* [[Documents supplied to teams]]
+* [[Hackathon documents supplied to teams]]
 * Tasks
