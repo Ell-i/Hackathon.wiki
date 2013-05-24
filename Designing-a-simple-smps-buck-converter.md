@@ -37,4 +37,4 @@ The good people at several component manufacturers produce excellent learning ma
 
 # Preselected components
 
-The [[LED-driver-SMPS-buck-converter-components]] are listed separately.
+The [[LED driver SMPS buck converter components]] are listed separately.
