@@ -26,7 +26,7 @@ The tutorial consists of four parts: basics of Arduino, what Ell-i brings to Ard
 # Building an actual PoE-based LED driver
 
 * [[LED driver SMPS buck converter components]]
-* [[Assembling a basic LED driver]]
-* [[Forward control PWM software]]
-* [[Feedback loop hardware and software]]
-* [[Final testing]]
+* [[LED driver basic assembly]]
+* [[LED driver forward control PWM]]
+* [[LED driver feedback loop]]
+* [[LED driver final testing]]
