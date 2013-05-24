@@ -2,7 +2,7 @@ The buck converter used in the design requires a minimum PWM frequency of 50 kHz
 
 This example code assumes the following ELL-i pin assignments:
 
-* PWM output on [Arduino D5](Expansion headers) ([[STM32F051]] PA7), Timer 14 Channel 1
+* PWM output on [Arduino D5](Expansion headers) ([STM32F051](Component-STM32F051) PA7), Timer 14 Channel 1
 
 This pin was selected in order to have an independent Timer/Counter channel, thereby causing the least amount of interference with possible other functions.
 
