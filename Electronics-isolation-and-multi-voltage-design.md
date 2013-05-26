@@ -43,6 +43,7 @@ Capacitors are used in many high frequency isolation needs as they are very chea
 
 ![Isolation - capacitive](isolation-capacitive.png)
 
-# Magnetoresistive isolation
+# Special driver integrated solutions
 
-# Special driver components
+All these and some more exotic methods of passing signals through isolation are also available as ready-made integrated circuits. Some are tailored to a specific task, such as driving a high side FETs of a H bridge. If such a ready solution exists, it is usually worth digging into.
+
