@@ -1,6 +1,6 @@
 Every team receives a set of hardware for developing their selected prototype. The list as of now is not final at all and is not yet approved.
 
-* [[Elduino development board]]
+* [[Ellduino development board]]
 * A prototyping breadboard
 * 30cm x 40cm piece of board for project base
 * a selection of discrete components:

@@ -1,4 +1,4 @@
-Basic concepts of the simplest switch mode power supply - buck converter
+Basic concepts of the simplest Switching Mode Power Supply (SMPS) --- a buck converter
 
 # Components and layout
 
@@ -16,8 +16,25 @@ The switching element is controlled by a single PWM signal. Normally frequenty o
 
 Actually getting the control signal to switch the switching element on and off may pose a problem. The switching element may be at a high voltage potential compared to the controller. The switching element may need tens of volts to switch on or off. If the switching element is a P-type FET and voltage differences are small, using a small N-type FET may just be the ticket.
 
-![Buck converter with N-fet driver](conceptual-buck-converter-with-n-fet-driver.png)
+![Conceptual buck converter with N-fet driver](conceptual-buck-converter-with-n-fet-driver.png)
+
+Using Power over Ethernet the input voltage may be as high as 50 Volts. This requires a slight modification, the driving N-type FET now drives a resistor divider that protects the actual switching P-type FET from too high potential difference between the Gate and Source.
+
+![Conceptual buck converter with a resistor divider and N-fet driver](conceptual-buck-converter-with-a-resistor-divider-and-n-fet.png)
+
+# Controlling ripple and EMC
+
+Any switch mode power supply will have ripple in its output. Some loads do not care about it while some do. A LED will happily live with high ripple, but the cable from the buck to the LED may act as an a transmitter antenna radiating electromagnetic noise. As a standard practice, a parallel capacitor is added. 
+
+![Conceptual buck converter final illustration](conceptual-buck-converter-final.png)
+
+Usually the biggest harmful electromagnetic noise transmission happens at buck input. This is compensated with a parallel capacitor as well. For even less noise, a series inductor might be considered.
 
 # Component selection
 
 The good people at several component manufacturers produce excellent learning material published on the web. In this tutorial, we are basing on a [Microchip](http://www.microchip.com) originated document: [Buck Converter Design Example Web seminar](http://simonthenerd.com/files/smps/SMPSBuckDesign_031809.pdf). These concept documents, the product data sheets and application notes are generally of very excellent quality and provide good learning platform for all skill levels.
+
+
+# Preselected components
+
+The [[LED driver SMPS buck converter components]] are listed separately.

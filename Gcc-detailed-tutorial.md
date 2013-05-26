@@ -1,4 +1,4 @@
-This tutorial explains the Astronaut step by step tutorial and offers some variety for thought processing. Mostly we recommend sticking to the recommended tool choises but you're allowed to experiment. Please tell us of any good success using complimentary software in a non-breaking way.
+This tutorial explains the [Gcc astronaut tutorial] step by step, and offers some variety as feed for thought.  We recommend sticking to the recommended tool choices, though.  Of course, we'd love to hear of any success stories using alternative development tools in a non-breaking way.
 
 Satisfying the software requirements:
 

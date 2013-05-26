@@ -7,6 +7,6 @@ Please note that it is a good programming practise to always name your pins with
 static const int TEMPERATURE_INPUT = A0;
 ```
 
-* [[Basic binary input]]
-* [[Basic analogue input]]
-* [[Advanced analogue input]]
+* [[Arduino basic binary input]]
+* [[Arduino basic analogue input]]
+* [[Arduino advanced analogue input]]

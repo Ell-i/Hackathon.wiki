@@ -1,10 +1,9 @@
 This page aggregates pages related to the EIT/Ell-i Hackathon
 
-* [[Team requirements]]
+* [[Hackathon team requirements]]
   * Materials
   * Skills
-* [[Ell-i requirements]]
+* [[Hackathon requirements]]
   * [[Hackathon supplied hardware]]
-  * [[Documents supplied to teams]]
+  * [[Hackathon documents supplied to teams]]
   * Tasks
-* [[EIT requirements]]
