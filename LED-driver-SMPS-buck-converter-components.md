@@ -11,4 +11,4 @@ In the example LED driver, the following components are used:
 
 Need a schematics figure here.
 
-![Preliminary schematics without component values](poe-buck-led-driver.png)
+![Preliminary schematics without component values](poe-buck-power-led-driver.png)
