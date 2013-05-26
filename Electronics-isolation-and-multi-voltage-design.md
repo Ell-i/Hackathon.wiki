@@ -8,6 +8,8 @@ Usually total galvanic isolation is not necessary so the system may share a sing
 
 Voltage potentials may be single- or double-sided. Single-sided multivoltage systems are most common nowadays. Many audio systems use double-sided multivoltage systems.
 
+![Illustration of a double-sided multivoltage system](double-sided-multivoltage-illustration.png)
+
 Isolation
 
 Optical isolation
