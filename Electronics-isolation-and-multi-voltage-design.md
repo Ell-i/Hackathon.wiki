@@ -15,9 +15,11 @@ Usually total galvanic isolation is not necessary so the system may share a sing
 
 For systems sharing a common potential, communicating signals between voltage domains is usually a simple level translation. Shifting level from a higher potential to lower is easily done with a [resistor divider](http://en.wikipedia.org/wiki/Voltage_divider#Resistive_divider)
 
-
-
 ![Illustration of a common ground level down shift](common-ground-level-shift-down-illustration.png)
+
+Translating from a lower to a higher potential is most easily done with a FET and a pull up resistor. You may take note that this is very similar to driving a load using a low side switch.
+
+![Illustration of a common ground level up shift](common-ground-level-shift-up-illustration.png)
 
 # Isolation
 
