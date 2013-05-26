@@ -33,13 +33,15 @@ Signals with continous DC component are usually isolated with optoisolators. The
 
 # Inductive isolation
 
-Transformers isolate and scale the signal level and are usually simple to interface to. On the downside, transformers are not able to pass a continous DC signal and are quite expensive, especially if a common standard model is not suitable. Linearity may be an issue.
+Transformers isolate and scale the signal level and are usually simple to interface to. On the downside, transformers are not able to pass a continous DC signal and are quite expensive, especially if a common standard model is not suitable. Linearity may be an issue and bandwidth is limited.
 
 ![Isolation - transformer](isolation-inductive.png)
 
 # Capacitive isolation
 
-Capacitors isolate 
+Capacitors are used in many high frequency isolation needs as they are very cheap and their performance is easily predictable. They do not pass a continous DC signal.
+
+![Isolation - capacitive](isolation-capacitive.png)
 
 # Magnetoresistive isolation
 
