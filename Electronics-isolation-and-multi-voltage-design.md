@@ -2,13 +2,20 @@
 
 Many electronic design blocks have vastly different power and voltage needs. Combining these blocks together in a system creates a need for systematical protection between blocks.
 
-Usually total galvanic isolation is not necessary so the system may share a single common reference potential. For most designs this is called ground potential. Most commonly the control circuit will be using 3.3V or 5V logic level voltage and the controlled circuits use a higher voltage, such as roughly 48V as in Power over Ethernet.
 
 ![Illustration of a single-sided multivoltage system](single-sided-multivoltage-illustration.png)
 
 Voltage potentials may be single- or double-sided. Single-sided multivoltage systems are most common nowadays. Many audio systems use double-sided multivoltage systems.
 
 ![Illustration of a double-sided multivoltage system](double-sided-multivoltage-illustration.png)
+
+# Level translation
+
+Usually total galvanic isolation is not necessary so the system may share a single common reference potential. For most designs this is called ground potential. Most commonly the control circuit will be using 3.3V or 5V logic level voltage and the controlled circuits use a higher voltage, such as roughly 48V as in Power over Ethernet.
+
+For systems sharing a common potential, communicating signals between voltage domains is usually a simple level translation. Shifting level from a higher potential to lower is easily done with a [[resistor divider]](http://en.wikipedia.org/wiki/Voltage_divider#Resistive_divider)
+
+![Illustration of a common ground level down shift](common-ground-level-shift-down-illustration.png)
 
 # Isolation
 
