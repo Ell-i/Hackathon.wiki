@@ -10,3 +10,5 @@ In the example LED driver, the following components are used:
 * 100 kOhm resistor and 100 pF capacitor for the low-pass filter
 
 Need a schematics figure here.
+
+![Preliminary schematics without component values](poe-buck-led-driver.png)
