@@ -29,6 +29,8 @@ Modules operating on different voltage levels need good protection from each oth
 
 Signals with continous DC component are usually isolated with optoisolators. These devices have a LED and a optodetector optically connected in a single package. The output signal is linearly related to the input signal. Driving and receiving the signal requires a tailored but simple circuit. Signal level on both sides is small. Performance and linearity are good while components are cheap.
 
+![Isolation - optoisolator](isolation-optoisolator.png)
+
 # Inductive isolation
 
 Transformers isolate and scale the signal level and are usually simple to interface to. On the downside, transformers are not able to pass a continous DC signal and are quite expensive, especially if a common standard model is not suitable. Linearity may be an issue.
