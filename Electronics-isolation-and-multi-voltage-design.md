@@ -47,4 +47,6 @@ Capacitors are used in many high frequency isolation needs as they are very chea
 
 All these and some more exotic methods of passing signals through isolation are also available as ready-made integrated circuits. Some are tailored to a specific task, such as driving a high side FETs of a H bridge. If such a ready solution exists, it is usually worth digging into.
 
+Illustrated here is a H bridge driver for a loudspeaker. The problem with driving such a bridge is that the gate drive signal is referenced to the source terminal. For the lower side FETs this is no problem, but the high side FETs source terminals are floating and may easily be tens of volts above ground potential.
+
 ![Special driver example H bridge](special-driver-need-h-bridge.png)
