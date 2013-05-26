@@ -35,6 +35,8 @@ Signals with continous DC component are usually isolated with optoisolators. The
 
 Transformers isolate and scale the signal level and are usually simple to interface to. On the downside, transformers are not able to pass a continous DC signal and are quite expensive, especially if a common standard model is not suitable. Linearity may be an issue.
 
+![Isolation - transformer](isolation-inductive.png)
+
 # Capacitive isolation
 
 Capacitors isolate 
