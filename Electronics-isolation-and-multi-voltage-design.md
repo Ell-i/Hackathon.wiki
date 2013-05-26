@@ -12,9 +12,18 @@ Voltage potentials may be single- or double-sided. Single-sided multivoltage sys
 
 Isolation
 
+Modules operating on different voltage levels need good protection from each other while allowing for control messages to pass the protection. This protection is accomplished with galvanically isolating the subcircuits and using some of the following methods of communication.
+
 Optical isolation
+
+Signals with continous DC component are usually isolated with optoisolators. These devices have a LED and a optodetector optically connected in a single package. The output signal is linearly related to the input signal.
 
 Inductive isolation
 
+Transformers 
+
 Capacitive isolation
 
+Magnetoresistive isolation
+
+Special driver components
