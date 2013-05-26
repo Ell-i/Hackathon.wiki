@@ -1,0 +1,18 @@
+Multi-voltage domains
+
+Many electronic design blocks have vastly different power and voltage needs. Combining these blocks together in a system creates a need for systematical protection between blocks.
+
+Usually total galvanic isolation is not necessary so the system may share a single common reference potential. For most designs this is called ground potential. Most commonly the control circuit will be using 3.3V or 5V logic level voltage and the controlled circuits use a higher voltage, such as roughly 48V as in Power over Ethernet.
+
+![Illustration of a single-sided multivoltage system](single-sided-multivoltage-illustration.png)
+
+Voltage potentials may be single- or double-sided. Single-sided multivoltage systems are most common nowadays. Many audio systems use double-sided multivoltage systems.
+
+Isolation
+
+Optical isolation
+
+Inductive isolation
+
+Capacitive isolation
+
