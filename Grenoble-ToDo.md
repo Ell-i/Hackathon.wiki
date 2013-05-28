@@ -1,5 +1,5 @@
 ### Arduino IDE
-* Compile and test Linux and Windows version of [[Stm32flash]]  -- Kamesh & Pekka
+* Compile and test Linux and Windows version of [stm32flash][Software stm32flash]  -- Kamesh & Pekka
   * Optionally compile and test Linux and Windows version of [[stlink]] -- Kamesh & Pekka
 * **DONE** Cleanup of the hardware/arduino/sam folder -- Pekka
 * Compile Mac OS X, Windows and Linux binaries of the Ell-i Arduino IDE  -- Pekka & Kamesh
@@ -29,7 +29,7 @@
 * [[Arduino Development environment]] -- Kamesh
 * [[Arduino Atmel 8-bit AVR MCUs]] -- Matti
 * [[Arduino prototyping with a breadboard]] -- Teemu
-* **DONE* [[Electronics isolation and multi-voltage design]] -- Teemu
+* **DONE** [[Electronics isolation and multi-voltage design]] -- Teemu
 * [[Electronics oscilloscope measurements]] -- Teemu
 * **DONE** [[LED driver SMPS buck converter components]] -- Pekka
   * Still need schematics
