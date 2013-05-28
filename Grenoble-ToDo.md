@@ -1,5 +1,5 @@
 ### Arduino IDE
-* Compile and test Linux and Windows version of [stm32flash][Software stm32flash]  -- Kamesh & Pekka
+* Compile and test Linux and Windows version of [stm32flash](Software stm32flash)  -- Kamesh & Pekka
   * Optionally compile and test Linux and Windows version of [[stlink]] -- Kamesh & Pekka
 * **DONE** Cleanup of the hardware/arduino/sam folder -- Pekka
 * Compile Mac OS X, Windows and Linux binaries of the Ell-i Arduino IDE  -- Pekka & Kamesh
