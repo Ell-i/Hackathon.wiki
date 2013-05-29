@@ -16,9 +16,13 @@ Triggering can either happen freerunning (no trigger) or when a signal on a sele
 
 ![An illustration of an oscilloscope](http://upload.wikimedia.org/wikipedia/en/f/f2/WTPC_Oscilloscope-1.jpg)
 
+Normal oscilloscope probes are 10x attenuating. They might have a non-attentuated setting at much reduced performance. Use the 10x attentuated setting and scale all readings 10x in your mind. [A somewhat technical article explaining the most common probe types.](http://www.radio-electronics.com/info/t_and_m/oscilloscope/oscilloscope_probes.php)
+
 # Measuring voltage
 
 Measuring voltage is the base mode of a normal oscilloscope. Usually it is a good idea to quicly check the voltage with a multimeter and if it fits the oscilloscope input range then applying the probe. As mentioned earlier, all channels share a common terminal so all the probe grounds should be connected to the same potential. Likewise, one probe ground is usually enough and the rest can be detached if probes allow. This will harm the sensitivity a bit but is a lot neater around a crowded breadboard.
+
+![An oscilloscope probe measurement on a breadboard](http://upload.wikimedia.org/wikipedia/commons/thumb/6/67/ScopeProbe.JPG/220px-ScopeProbe.JPG)
 
 # Measuring current
 
