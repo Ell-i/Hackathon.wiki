@@ -14,6 +14,7 @@ Vertical axis scale is set individually per channel and is set in voltage units 
 
 Triggering can either happen freerunning (no trigger) or when a signal on a selected channel passes a set level. This can sometimes be useful when inspecting repetitive analog signals.
 
+Here is a neat Wikipedia illustration of a basic oscilloscope.
 ![An illustration of an oscilloscope](http://upload.wikimedia.org/wikipedia/en/f/f2/WTPC_Oscilloscope-1.jpg)
 
 Normal oscilloscope probes are 10x attenuating. They might have a non-attentuated setting at much reduced performance. Use the 10x attentuated setting and scale all readings 10x in your mind. [A somewhat technical article explaining the most common probe types.](http://www.radio-electronics.com/info/t_and_m/oscilloscope/oscilloscope_probes.php)
