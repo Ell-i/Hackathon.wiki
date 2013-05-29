@@ -22,4 +22,8 @@ void loop() {
 }
 ```
 
+![PoE LED driver schematics with low-pass filter highlighted](poe-buck-power-led-driver-annotated.png)
+
+Figure 1.  Schematics for a Power-over-Ethernet LED driver, with the low-pass filter highlighted
+
 
