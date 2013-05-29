@@ -8,9 +8,9 @@ A channel in an oscilloscope measures the probe terminal voltage against the pro
 
 For this reason, most of the measurements are going to be voltage referenced to supply ground.
 
-Horizontal axis scale is common to all channels and is set in time units per a grid square. After a while of trying around, you will start to guesstimate the correct range for your signals.
+Horizontal axis scale is common to all channels and is set in time units per a grid square (division). After a while of trying around, you will start to guesstimate the correct range for your signals.
 
-Vertical axis scale is set individually per channel and is set in voltage units per a grid square. The zero point is adjustable per channel so you can easily set up your channels for each measurement. Pressing the GND button for a channel will show zero level for that channel. On most normal scopes this will not affect the measured circuit at all.
+Vertical axis scale is set individually per channel and is set in voltage units per a grid square (division). The zero point is adjustable per channel so you can easily set up your channels for each measurement. Pressing the GND button for a channel will show zero level for that channel. On most normal scopes this will not affect the measured circuit at all.
 
 Triggering can either happen freerunning (no trigger) or when a signal on a selected channel passes a set level. This can sometimes be useful when inspecting repetitive analog signals.
 
@@ -18,7 +18,7 @@ Triggering can either happen freerunning (no trigger) or when a signal on a sele
 
 # Measuring voltage
 
-Measuring voltage is the base mode of a normal oscilloscope. Usually it is a good idea to quicly check the voltage with a multimeter and then applying the probe. As mentioned earlier, all channels share a common terminal so all the probe grounds should be connected to the same potential. Likewise, one probe ground is usually enough and the rest can be detached if probes allow. This will harm the sensitivity a bit but is a lot neater around a crowded breadboard.
+Measuring voltage is the base mode of a normal oscilloscope. Usually it is a good idea to quicly check the voltage with a multimeter and if it fits the oscilloscope input range then applying the probe. As mentioned earlier, all channels share a common terminal so all the probe grounds should be connected to the same potential. Likewise, one probe ground is usually enough and the rest can be detached if probes allow. This will harm the sensitivity a bit but is a lot neater around a crowded breadboard.
 
 # Measuring current
 
