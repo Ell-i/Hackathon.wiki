@@ -1,6 +1,6 @@
 This page explains how to create a feedback loop in a PWM controlled SMPS converter.  In the example case, we measure the voltage drop over a 1 Ohm shunt resistor, placed between the LED and ground.  The current flowing through the LED causes a voltage drop over the shunt resistor.  The voltage drop is passed through a low pass filter to an ADC PIN on the MCU. 
 
-The capacitor in the low pass filter has been chosen to be relatively large (100 pF) to provide enough of current to the ADC measurement capacitor.  As our designed lowest PWM frequency is 50 kHz, the low pass filter has designed with cut off frequency is 25 kHz.  Consequently, we use a 47 kOhm resistor.
+The capacitor in the low pass filter has been chosen to be relatively large (100 pF) to provide enough of current to the ADC measurement capacitor.  As our designed lowest PWM frequency is 50 kHz, the low pass filter has designed with cut off frequency is 25 kHz.  Consequently, we use a 47 kOhm resistor.  The values in the schematics have an even lower cut off frequency, 15 kHz, and therefore a 100 kOhm resistor.
 
 The ADC value is simply read in the ``loop``, and if it above a threshold, the PWM is cut off.
 
