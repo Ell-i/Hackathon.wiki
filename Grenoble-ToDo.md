@@ -30,7 +30,7 @@
 * [[Arduino Atmel 8-bit AVR MCUs]] -- Matti
 * **DONE** [[Arduino prototyping with a breadboard]] -- Teemu
 * **DONE** [[Electronics isolation and multi-voltage design]] -- Teemu
-* [[Electronics oscilloscope measurements]] -- Teemu
+* **DONE** [[Electronics oscilloscope measurements]] -- Teemu
 * **DONE** [[LED driver SMPS buck converter components]] -- Pekka
 * [[LED driver basic assembly]] -- Teemu
 * **DONE** [[LED driver forward control PWM]] (tested on STM32F0 discovery board)
