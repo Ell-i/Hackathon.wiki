@@ -12,3 +12,5 @@ L1:2, C1:+, D1:A
 D1:C, R3:1, Rshunt:1
 R3:2, C2:1
 ```
+
+This is not really helpful, but mainly illustrates that a circuit network can be described textually and fed into analysing programs. No, not helpful at all. Will have to provide a pretty picture.
