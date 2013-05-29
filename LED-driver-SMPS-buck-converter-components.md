@@ -9,6 +9,7 @@ In the example LED driver, the following components are used:
 * 0.1 Ohm or 1.0 Ohm resistor for current measurement
 * 100 kOhm resistor and 100 pF capacitor for the low-pass filter
 
-Need a schematics figure here.
+![Preliminary PoE LED driver schematics](poe-buck-power-led-driver.png)
 
-![Preliminary schematics without component values](poe-buck-power-led-driver.png)
+Figure 1.  Preliminary schematics for a Power-over-Ethernet LED driver
+
