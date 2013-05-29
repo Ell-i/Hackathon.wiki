@@ -14,6 +14,8 @@ Vertical axis scale is set individually per channel and is set in voltage units 
 
 Triggering can either happen freerunning (no trigger) or when a signal on a selected channel passes a set level. This can sometimes be useful when inspecting repetitive analog signals.
 
+![An illustration of an oscilloscope](http://upload.wikimedia.org/wikipedia/en/f/f2/WTPC_Oscilloscope-1.jpg)
+
 # Measuring voltage
 
 Measuring voltage is the base mode of a normal oscilloscope. Usually it is a good idea to quicly check the voltage with a multimeter and then applying the probe. As mentioned earlier, all channels share a common terminal so all the probe grounds should be connected to the same potential. Likewise, one probe ground is usually enough and the rest can be detached if probes allow. This will harm the sensitivity a bit but is a lot neater around a crowded breadboard.
