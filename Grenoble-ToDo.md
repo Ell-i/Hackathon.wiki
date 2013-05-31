@@ -1,7 +1,6 @@
-
 ### Arduino IDE
-* **ONGOING**Compile and test Linux and Windows version of [stm32flash](Software stm32flash)  -- Kamesh & Pekka
-  * **DROPPED** Optionally compile and test Linux and Windows version of [[stlink]] -- Kamesh & Pekka
+* **ONGOING** Compile and test Linux and Windows version of [stm32flash](Software stm32flash)  -- Kamesh & Pekka
+  * **DROPPED** Optionally compile and test Linux and Windows version of [[stlink]]
 * **DONE** Cleanup of the hardware/arduino/sam folder -- Pekka
 * Compile Mac OS X, Windows and Linux binaries of the Ell-i Arduino IDE  -- Pekka & Kamesh
 
@@ -22,11 +21,9 @@
 * **DONE** Breadboard design
 * **ONGOING** Build and test one unit -- Pekka
 
-### **MOSTLY DONE** Packaging etc
-
-Missing from packaging
+### **MOSTLY DONE** Packaging etc, missing things:
 * **ONGOING** 48V PSU (at Leppävaara)
-* Pliers, fuses, extra resistors
+* Pliers, fuses, extra resistors, proto shields
 
 ### Wiki
 * [[Arduino Development environment]] -- Kamesh
