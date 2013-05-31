@@ -1,5 +1,6 @@
  Equipment      | Model           | # units | Remarks
 ----------------|-----------------|---------|----------------------
+ LED projector  | Targetti Neptune| 1       | 
  48V PSU        | MU24-1480050-C5 | 5       | 
  PoE injector   | TL-POE150S      | 5       |
  PoE injector   | POE-400         | 1       | 4-port
@@ -34,11 +35,14 @@
  Ell-duino      | Non-patched     | 1       | 
  Proto shield   | With buck build | 1       | 
 
-
-## Missing
+## Unclear / missing / not packed / elsewhere
  
  Equipment      | Model           | # units | Remarks
-----------------|-----------------|---------|----------------------
+----------------|-----------------|---------|--------------------------
  48V PSU        | TBD             | 1       | Not packed yet
+ Pliers         | Any             | 2-3     | Wire cutting / Straight
+ Fuses          | 500 mA          | min 5   | With holders?
+ Proto boards   | With sensors    | 6       | Teemu has them
+
 
  
