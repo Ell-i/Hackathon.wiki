@@ -10,10 +10,10 @@
 * Compile Mac OS X, Windows and Linux binaries of the Ell-i Arduino IDE  -- Pekka & Kamesh
 
 ### Sensor shields
-* Final design & soldering -- Eero & Teemu
+* **ONGOING** Final design & soldering -- Eero & Teemu
 
 ### Sensor libraries
-* Verify that the existing sensor Arduino C++ sketches work on Arduino Uno -- Teemu
+* **DONE** Verify that the existing sensor Arduino C++ sketches work on Arduino Uno -- Teemu
     * Verify that the sketches compile on Arduino Due -- Teemu
 * Tentative list of libraries:
     * Dallas DS18B22 temperature sensor: [1-wire library](https://github.com/ntruchsess/arduino-OneWire)
