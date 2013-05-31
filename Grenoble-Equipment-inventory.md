@@ -1,4 +1,4 @@
-## Packet into Pekka's suitcase
+## Packed into Pekka's suitcase
 
  Equipment      | Model           | # units | Remarks
 ----------------|-----------------|---------|----------------------
