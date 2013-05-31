@@ -1,3 +1,8 @@
+### MISC IMPORTANT
+* A printed form for checking out Ell-duino boards -- Pekka
+  * Firmware to read Ell-duino board serial number over serial line --Pekka
+* Write up Thursday's open source world cafe results --Pekka
+
 ### Arduino IDE
 * **ONGOING** Compile and test Linux and Windows version of [stm32flash](Software stm32flash)  -- Kamesh & Pekka
   * **DROPPED** Optionally compile and test Linux and Windows version of [[stlink]]
