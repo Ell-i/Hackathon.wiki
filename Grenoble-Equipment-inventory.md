@@ -1,3 +1,5 @@
+## Packet into Pekka's suitcase
+
  Equipment      | Model           | # units | Remarks
 ----------------|-----------------|---------|----------------------
  LED projector  | Targetti Neptune| 1       | 
