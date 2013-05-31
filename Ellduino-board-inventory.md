@@ -1,0 +1,64 @@
+## Models
+
+ Model | Explanation
+-------+--------------------------------------------------
+ P/T+  | Proto, with transformers soldered
+ P/T+- | Proto, with transformers soldered, faulty patch
+ P/T-  | Proto, without transformers soldered
+ P/P   | Proto, production series
+ P/P+  | Proto, production series, patched by Timo
+
+## Boards
+
+ # | Model  | Serial number  | Location        | Notes
+---|--------|----------------|-----------------|------------------------
+ 1 | P/T+   | TBD            | Ell-i storage   | RED led at D13
+ 2 | P/T-   | TBD            | Ell-i storage   | 
+ 3 | P/T-   | TBD            | Ell-i storage   | 
+ 4 | P/T-   | TBD            | Ell-i storage   | 
+ 5 | P/T-   | TBD            | Ell-i storage   | Transformers missing
+ 6 | P/T+-  | TBD            | Ell-i storage   | 
+ 7 | P/T+-  | TBD            | Ell-i storage   | 
+ 8 | P/T+-  | TBD            | Kamesh          |
+ 9 | P/P    | TBD            | Pekka           |
+10 | P/P    | TBD            | Antti           |
+11 | P/P+   | TBD            | Grenoble        |
+12 | P/P+   | TBD            | Grenoble        |
+13 | P/P+   | TBD            | Grenoble        |
+14 | P/P+   | TBD            | Grenoble        |
+15 | P/P+   | TBD            | Grenoble        |
+16 | P/P+   | TBD            | Grenoble        |
+17 | P/P+   | TBD            | Grenoble        |
+18 | P/P+   | TBD            | Grenoble        |
+19 | P/P    | TBD            | Senseg          | Waiting for transformer
+20 | P/P    | TBD            | Ell-i storage   | 
+21 | P/P    | TBD            | Ell-i storage   |
+22 | P/P    | TBD            | Ell-i storage   |
+23 | P/P    | TBD            | Ell-i storage   |
+24 | P/P    | TBD            | Ell-i storage   |
+25 | P/P    | TBD            | Ell-i storage   |
+26 | P/P    | TBD            | Ell-i storage   |
+27 | P/P    | TBD            | Ell-i storage   |
+28 | P/P    | TBD            | Ell-i storage   |
+29 | P/P    | TBD            | Ell-i storage   |
+30 | P/P    | TBD            | Ell-i storage   |
+31 | P/P    | TBD            | Ell-i storage   |
+32 | P/P    | TBD            | Ell-i storage   |
+33 | P/P    | TBD            | Ell-i storage   |
+34 | P/P    | TBD            | Ell-i storage   |
+35 | P/P    | TBD            | Ell-i storage   |
+36 | P/P    | TBD            | Ell-i storage   |
+37 | P/P    | TBD            | Ell-i storage   |
+38 | P/P    | TBD            | Ell-i storage   |
+39 | P/P    | TBD            | Ell-i storage   |
+40 | P/P    | TBD            | Ell-i storage   |
+41 | P/P    | TBD            | Ell-i storage   |
+42 | P/P    | TBD            | Ell-i storage   |
+43 | P/P    | TBD            | Ell-i storage   |
+44 | P/P    | TBD            | Ell-i storage   |
+45 | P/P    | TBD            | Ell-i storage   |
+46 | P/P    | TBD            | Ell-i storage   |
+47 | P/P    | TBD            | Ell-i storage   |
+48 | P/P    | TBD            | Ell-i storage   |
+49 | P/P    | TBD            | Ell-i storage   |
+50 | P/P    | TBD            | Ell-i storage   |
