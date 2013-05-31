@@ -13,7 +13,7 @@
  Prog. board    | FTDI basic      | 
  ELL-duino      | Yellow patch    | 8       | Not tested
  Proto shield   | With breadboard | 1       | Packed
- RCD Box        | Rs, Cs and Ds   | 1       | 
+ RCD Box        | Rs, Cs and LEDs | 1       | 
  Resistor 0.1Ohm| 3W              | 5       |
  Resistor 1Ohm  | 3W              | 5       |
  Coil 330 uH    | RLB0914-331KL   | 20+     |
