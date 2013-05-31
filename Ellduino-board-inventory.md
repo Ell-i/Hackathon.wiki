@@ -1,7 +1,7 @@
 ## Models
 
  Model | Explanation
--------+--------------------------------------------------
+-------|--------------------------------------------------
  P/T+  | Proto, with transformers soldered
  P/T+- | Proto, with transformers soldered, faulty patch
  P/T-  | Proto, without transformers soldered
