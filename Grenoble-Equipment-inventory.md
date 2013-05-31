@@ -1,7 +1,6 @@
  Equipment      | Model           | # units | Remarks
 ----------------|-----------------|---------|----------------------
  48V PSU        | MU24-1480050-C5 | 5       | 
- 48V PSU        | TBD             | 1       | Not packed yet
  PoE injector   | TL-POE150S      | 5       |
  PoE injector   | POE-400         | 1       | 4-port
  Ethernet Cable | INVAX           | 5       | Grey, short
@@ -10,9 +9,7 @@
  Ethernet Cable | Type CM         | 1       | Orange, crossover
  Prog. board    | FTDI basic      | 
  ELL-duino      | Yellow patch    | 8       | Not tested
- Ell-duino      | Non-patched     | 1       | Checked out by P.N.
  Proto shield   | With breadboard | 1       | Packed
- Proto shield   | With buck build | 1       | Not packed yet
  RCD Box        | Rs, Cs and Ds   | 1       | 
  Resistor 0.1Ohm| 3W              | 5       |
  Resistor 1Ohm  | 3W              | 5       |
@@ -27,6 +24,21 @@
  Jump wire      | Various colours | 1 box   | 
  Breadboard     | Mini, white     | 1       |
  Components     | Misc            | 1 box   | Freezer box
+ Pliers         | 2201G-160       | 1       | Wire cutting
+ Pliers         | 2101G-125       | 1       | Wire cutting
+
+## Separately at backpack
+
+ Equipment      | Model           | # units | Remarks
+----------------|-----------------|---------|----------------------
+ Ell-duino      | Non-patched     | 1       | 
+ Proto shield   | With buck build | 1       | 
+
+
+## Missing
  
+ Equipment      | Model           | # units | Remarks
+----------------|-----------------|---------|----------------------
+ 48V PSU        | TBD             | 1       | Not packed yet
 
  
