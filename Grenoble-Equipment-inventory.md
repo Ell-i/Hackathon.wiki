@@ -3,14 +3,16 @@
  Equipment      | Model           | # units | Remarks
 ----------------|-----------------|---------|----------------------
  LED projector  | Targetti Neptune| 1       | 
- 48V PSU        | MU24-1480050-C5 | 5       | 
+ 48V PSU        | MU24-1480050-C5 | 5       | Not grounded
+ 48V PSU        | LTE65E-S5-1     | 1       | Good grounding
  PoE injector   | TL-POE150S      | 5       |
  PoE injector   | POE-400         | 1       | 4-port
  Ethernet Cable | INVAX           | 5       | Grey, short
  Ethernet Cable | Delta Supreme   | 1       | Grey, rather short
  Ethernet Cable | ETL verified    | 1       | Grey, very short
  Ethernet Cable | Type CM         | 1       | Orange, crossover
- Prog. board    | FTDI basic      | 
+ Prog. board    | FTDI basic      | 8       |
+ USB-mini cable | Black           | 5       | 
  ELL-duino      | Yellow patch    | 8       | Not tested
  Proto shield   | With breadboard | 1       | Packed
  RCD Box        | Rs, Cs and LEDs | 1 box   | 
@@ -41,7 +43,6 @@
  
  Equipment      | Model           | # units | Remarks
 ----------------|-----------------|---------|--------------------------
- 48V PSU        | TBD             | 1       | Not packed yet
  Pliers         | Any             | 2-3     | Wire cutting / Straight
  Fuses          | 500 mA          | min 5   | With holders?
  Proto boards   | With sensors    | 6       | Teemu has them
