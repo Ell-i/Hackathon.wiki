@@ -44,6 +44,7 @@
 
 ### Slideware
 * **ONGOING** Pekka's slides -- Pekka
-* Teemu's slides -- Teemu & Pekka
+* **ONGOING** Teemu's slides -- Teemu & Pekka
+  [[Outline for Teemu]] -- Teemu
 * Review of Matti's slides -- Pekka
 * Review of everyone's slides -- Kamesh
