@@ -1,8 +1,7 @@
-# ## ### huh
 
 Arduino libraries and their examples need to be test compiled to see what APIs need work and if they are simple to fix or have to be forgotten for now.
 
-# NewPing
+### NewPing
 
 * NewPingExample **ERROR**
 ```
@@ -11,9 +10,10 @@ In file included from NewPingExample.ino:5:
 compilation terminated.
 ```
 
-# DHT-sensor-library
+### DHT-sensor-library
 
 * DS18x20_Temperature **OK**
 
 
-# arduino-OneWire
+### arduino-OneWire
+
