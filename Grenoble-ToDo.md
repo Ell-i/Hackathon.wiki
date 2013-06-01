@@ -10,11 +10,11 @@
 * Compile Mac OS X, Windows and Linux binaries of the Ell-i Arduino IDE  -- Pekka & Kamesh
 
 ### Sensor shields
-* **ONGOING** Final design & soldering -- Eero & Teemu
+* **DONE** Final design & soldering -- Eero & Teemu
 
 ### Sensor libraries
 * **DONE** Verify that the existing sensor Arduino C++ sketches work on Arduino Uno -- Teemu
-    * Verify that the sketches compile on Arduino Due -- Teemu
+    * **ONGOING** Verify that the sketches [[compile on Arduino Due]] -- Teemu
 * Tentative list of libraries:
     * Dallas DS18B22 temperature sensor: [1-wire library](https://github.com/ntruchsess/arduino-OneWire)
     * Humidity sensor: [Adafruit DHT library](https://github.com/adafruit/DHT-sensor-library)
