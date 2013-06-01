@@ -30,6 +30,13 @@ compilation terminated.
 
 ### DHT-sensor-library
 
+* DHTtester **ERROR**
+```
+/Users/teemu/Documents/Arduino/libraries/DHT/DHT.cpp: In member function 'boolean DHT::read()':
+/Users/teemu/Documents/Arduino/libraries/DHT/DHT.cpp:110: error: 'cli' was not declared in this scope
+/Users/teemu/Documents/Arduino/libraries/DHT/DHT.cpp:140: error: 'sei' was not declared in this scope
+```
+
 ### arduino-OneWire
 
 * DS18x20_Temperature **OK**
