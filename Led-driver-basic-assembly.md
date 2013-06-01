@@ -49,6 +49,6 @@ The circuit can be broken into the following networks, each of which can be one 
 
 Now that we have analysed the circuit into connection networks we can start assembling the components.
 
-Start with placing the switching fet Q1 and helper fet Q2. After these add the EMC filter capacitor C1. Hopefully you have a place for the inductor L1. Now that the biggest components are set, add the rest. Try to avoid letting component legs touching anything but the breadboard hole. The legs can be bent and shaped. Placement of components can be refactored with this in mind.
+Start with placing the switching fet Q1 and helper fet Q2. After these add the EMC filter capacitor C1. Hopefully you have a place for the inductor L1 and the shunt resistor Rshunt. Now that the biggest components are set, add the rest. Try to avoid letting component legs touching anything but the breadboard hole. The legs can be bent and shaped. Placement of components can be refactored with this in mind.
 
 You might want to draw a map of the breadboard section draw a prettier version to cross check between that, the actual breadboard and the netlist above.
