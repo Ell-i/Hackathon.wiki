@@ -47,4 +47,4 @@ The circuit can be broken into the following networks, each of which can be one 
   * R3: pin 2
   * C2: pin 1
 
-This is not really helpful, but mainly illustrates that a circuit network can be described textually and fed into analysing programs. No, not helpful at all. Will have to provide a pretty picture.
+Now that we have analysed the circuit into connection networks we can start assembling the components. Start with placing the switching fet Q1 and helper fet Q2. After these add the EMC filter capacitor C1. Now that the biggest components are set, add the rest. You might want to draw a map of the breadboard section draw a prettier version to cross check between that, the actual breadboard and the netlist above.
