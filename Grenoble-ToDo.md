@@ -37,7 +37,7 @@
 * **DONE** [[Electronics isolation and multi-voltage design]] -- Teemu
 * **DONE** [[Electronics oscilloscope measurements]] -- Teemu
 * **DONE** [[LED driver SMPS buck converter components]] -- Pekka
-* [[LED driver basic assembly]] -- Teemu
+* **DONE** [[LED driver basic assembly]] -- Teemu
 * **DONE** [[LED driver forward control PWM]] (tested on STM32F0 discovery board)
 * **DONE** [[LED driver feedback loop]] (tested on STM32F0 discovery board)
 * [[LED driver final testing]] -- Teemu & Pekka
