@@ -14,7 +14,7 @@
 
 ### Sensor libraries
 * **DONE** Verify that the existing sensor Arduino C++ sketches work on Arduino Uno -- Teemu
-    * **ONGOING** Verify that the sketches [[compile on Arduino Due]] -- Teemu
+    * **DONE** Verify that the sketches [[compile on Arduino Due]] -- Teemu
 * Tentative list of libraries:
     * Dallas DS18B22 temperature sensor: [1-wire library](https://github.com/ntruchsess/arduino-OneWire)
     * Humidity sensor: [Adafruit DHT library](https://github.com/adafruit/DHT-sensor-library)
@@ -37,7 +37,7 @@
 * **DONE** [[Electronics isolation and multi-voltage design]] -- Teemu
 * **DONE** [[Electronics oscilloscope measurements]] -- Teemu
 * **DONE** [[LED driver SMPS buck converter components]] -- Pekka
-* [[LED driver basic assembly]] -- Teemu
+* **DONE** [[LED driver basic assembly]] -- Teemu
 * **DONE** [[LED driver forward control PWM]] (tested on STM32F0 discovery board)
 * **DONE** [[LED driver feedback loop]] (tested on STM32F0 discovery board)
 * [[LED driver final testing]] -- Teemu & Pekka
