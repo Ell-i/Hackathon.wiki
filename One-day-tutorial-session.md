@@ -9,9 +9,9 @@ The tutorial consists of four parts: basics of Arduino, what Ell-i brings to Ard
 * [[Arduino prototyping with a breadboard]]
 * [[Arduino basic digital output]]
 * Sensors used in the tutorial
-   * [[Components DS18B22 Temperature sensor]]
-   * [[Components DHT22 Humidity sensor]]
-   * [[Components HC-SR04 Ultrasound]]
+   * [DS18B22 Temperature sensor](Components DS18B22 Temperature sensor)
+   * [DHT22 Humidity sensor](Components DHT22 Humidity sensor)
+   * [HC-SR04 Ultrasound](Components HC-SR04 Ultrasound)
 * [[Arduino getting input from Sensors]]
 
 ### Ell-i additions to Arduino
