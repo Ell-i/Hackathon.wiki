@@ -1,4 +1,4 @@
-Inspecting voltage, current, and PWM signals with an oscilloscope
+This Wiki page explains inspecting voltage, current, and PWM signals with an oscilloscope.
 
 # What is an oscilloscope?
 
