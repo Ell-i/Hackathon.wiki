@@ -38,7 +38,6 @@ There is a nice tutorial on [Arduino webpage](http://arduino.cc/en/Guide/Environ
 5. Choose Tools>Serial Port>USB
 6. Now you can compile a Sketch and upload it to the Ell-i board.
 
-###Running a simple program to test it.
 
 Prerequisites:
 1) ant, gcc, git
