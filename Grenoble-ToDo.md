@@ -40,7 +40,7 @@
 * **DONE** [[LED driver basic assembly]] -- Teemu
 * **DONE** [[LED driver forward control PWM]] (tested on STM32F0 discovery board)
 * **DONE** [[LED driver feedback loop]] (tested on STM32F0 discovery board)
-* [[LED driver final testing]] -- Teemu & Pekka
+* **ONGOING** [[LED driver final testing]] -- Teemu & Pekka
 
 ### Slideware
 * **ONGOING** Pekka's slides -- Pekka
