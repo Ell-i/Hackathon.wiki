@@ -22,7 +22,7 @@ In this workshop, we have prepared a number of Arduino Shields that have some so
 
 Figure 3.  A typical Arduino shield breadboard
 
-Contrary to what a beginner may assume, the terminal strip blocks (rows of hole) are **not** connected to any Arduino pins.  The Arduino pins are **only** connected to the Arduino headers.  (XXX Check the following with a multimeter:)  Not even the separate small GND and "+5V" rows at the end of the shield are connected to the Arduino pins; this has to be done separately with wiring them to the Arduino headers.
+Contrary to what a beginner may assume, the terminal strip blocks (rows of hole) are **not** connected to any Arduino pins.  The Arduino pins are **only** connected to the Arduino headers.
 
 ## Designing a breadboad configuration
 
