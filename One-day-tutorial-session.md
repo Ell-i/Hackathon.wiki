@@ -2,7 +2,7 @@ This page contains the background material for a single (extended) day tutorial.
 
 The tutorial consists of four parts: basics of Arduino, what Ell-i brings to Arduino, a few sections on electrical isolation, multi-voltage design, and using an oscilloscope, and finally set of sections that contain the topic-specific material.
 
-# Arduino basics
+## Arduino basics
 
 * [[Arduino Development environment]]
 * [[Arduino Atmel 8-bit AVR MCUs]]
@@ -14,17 +14,17 @@ The tutorial consists of four parts: basics of Arduino, what Ell-i brings to Ard
    * [[Components HC-SR04 Ultrasound]]
 * [[Arduino getting input from Sensors]]
 
-# Ell-i additions to Arduino
+### Ell-i additions to Arduino
 
 * [[Ellduino development environment]]
 
-# Relevant medium advanced electronics background
+## Relevant electronics background
 
 * [[Electronics isolation and multi-voltage design]]
 * [[Electronics oscilloscope measurements]]
 * [[SMPS buck converter basics]]
 
-# Building an actual PoE-based LED driver
+## Building an actual PoE-based LED driver
 
 * [[LED driver SMPS buck converter components]]
 * [[LED driver basic assembly]]
