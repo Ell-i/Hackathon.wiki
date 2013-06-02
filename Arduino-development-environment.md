@@ -38,6 +38,7 @@ There is a nice tutorial on [Arduino webpage](http://arduino.cc/en/Guide/Environ
 5. Choose Tools>Serial Port> (Choose appropriate USB)´
 
 **Note:**  On a Mac, the serial port might look like **/dev/tty.usbmodem241** or **/dev/tty.usbserial-1B1** or something similar. On a Linux machine, the serial port might look like **/dev/ttyUSB0** or **/dev/ttyUSB1** or something similar.
+
 6. Now you can compile a Sketch and upload it to the Ell-i board.
 
 
