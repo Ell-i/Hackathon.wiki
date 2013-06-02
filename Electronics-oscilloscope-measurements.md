@@ -36,4 +36,6 @@ As we do not have special current-measuring probes, to measure a current we need
 
 A pulse width modulation [PWM](http://en.wikipedia.org/wiki/Pulse-width_modulation) signal from a micro controller pin can be easily measured as we are interested in its voltage against the supply ground.
 
-The outgoing PWM signal signal 
+The PWM signal coming out from an MCU pin is a digital signal, varying between the logic zero and one.  In the 3.3V logic we are using, these levels are roughly 0V and 3.3V.  The frequency tells the number of high-low or low-high cycles in a seconds.  The duty defines how large fraction of a single cycle is spent in the high (or, in negative logic, the low) state.
+
+To measure a PWM signal, connect the oscilloscope probe ground to the MCU ground (or ground rail on the overall circuit) and the probe to the MCU output pin (or any other part of that wire *network* ).  Then adjust the oscilloscope time to match with the frequency and voltage with the voltage levels.  Finally, adjust the trigger so that you get a nice semi-stable picture on the screen.
