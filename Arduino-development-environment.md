@@ -5,14 +5,23 @@ Arduino IDE (integrated development environment) is a programming environment wh
 ###How to - Downloading IDE and compiling it from source (Linux, MAC OS, Windows)**
 a) Linux:
 
-Using a terminal, make a folder in your home directory by
+Using a terminal, make a folder in your home directory and then change to that directory
 
 ```
 mkdir Ell-i/
+cd Ell-i/
 ```
 
+Clone the Arduino git repository in the newly created folder
+```
+git clone git://github.com/Ell-i/Arduino.git
+```
 
-
+```
+cd Arduino
+cd build
+ant run
+```
 
 Description of IDE menus (there is a nice tutorial on Arduino webpage; http://arduino.cc/en/Guide/Environment)
 
