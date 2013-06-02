@@ -27,7 +27,7 @@ Now you can see the Arduino IDE if everything goes well.
 
 
 ### Description of IDE menus
-There is a nice tutorial on [Arduino webpage](http://arduino.cc/en/Guide/Environment).
+There is a nice tutorial on [Arduino webpage](http://arduino.cc/en/Guide/Environment) detailing what the IDE menus are and what they do.
 
 ###Connecting the ELL-i board to the host
 
