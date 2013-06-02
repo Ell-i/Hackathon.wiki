@@ -26,7 +26,8 @@ ant run
 Now you can see the Arduino IDE if everything goes well.
 
 
-Description of IDE menus (there is a nice tutorial on Arduino webpage; http://arduino.cc/en/Guide/Environment)
+### Description of IDE menus
+There is a nice tutorial on [Arduino webpage](http://arduino.cc/en/Guide/Environment).
 
 Connecting the ELL-i board to the host and running a simple blink program to test it.
 
