@@ -10,7 +10,7 @@ A typical breadboard is made of a plastic shell that holds together conductive, 
 
 The pattern of a breadboard is usually formed around a cleft at the middle.  Perpendicular to the cleft are rows of holes.  In a typical case, a DIL-packaged chip is inserted straddling the cleft, with each leg of the DIL connected to its own terminal strip, i.e. a row of holes.  All holes on the same row on the same side of the cleft are connected to each other.  On bigger breadboards, there are usually a number of buses; however, the Arduino shield breadboards typically have no busses at all.
 
-![Breadboard internal structure](http://upload.wikimedia.org/wikipedia/commons/6/60/Insidebreadboard_%286%29.jpg)
+![Breadboard internal structure](http://upload.wikimedia.org/wikipedia/commons/thumb/6/60/Insidebreadboard_%286%29.jpg/450px-Insidebreadboard_%286%29.jpg)
 
 Figure 2. The internal structure of a breadboard (from WikiMedia)
 
@@ -40,5 +40,4 @@ It is usually easiest to start with the components with strictest legs, such as 
 Component legs are usually not cut and components may hang in a haphazard-looking arrangement with an army of wires engtangling the whole mess.  This is completely normal in the initial phases.  Try to bend the components so as not to touch each other.  If possible, leave some space around each component so that an oscilloscope probe can be fit most anywhere.  
 
 When you are satisfied that a module works, it is possible to replace the long bendy wires with cut-to-length solid wires and cut all component legs to a desired length. This will make a breadboard prototype last a transit and tolerate handling much better.  However, if you're running out of time and it works, don't touch a working circuit.  Prettyfying a module may introduce mistakes and you will be set back.
-
 
