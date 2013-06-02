@@ -27,7 +27,7 @@
 * **ONGOING** Build and test one unit -- Pekka
 
 ### **MOSTLY DONE** Packaging etc, missing things:
-* **ONGOING** 48V PSU (at Leppävaara)
+* **DONE** 48V PSU (at Leppävaara)
 * Pliers, fuses, extra resistors, proto shields
 
 ### Wiki
