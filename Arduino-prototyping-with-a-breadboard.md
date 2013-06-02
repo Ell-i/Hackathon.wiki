@@ -37,7 +37,7 @@ It is usually easiest to start with the components with strictest legs, such as 
 
 ## Building a breadboard configuration
 
-Component legs are usually not cut and components may hang in a haphazard-looking arrangement with an army of wires engtangling the whole mess.  This is completely normal in the initial phases.  Try to bend the components so as not to touch each other.  If possible, leave some space around each component so that an oscilloscope probe can be fit most anywhere.  
+Initially, when trying a design, component legs are usually not cut and components may hang in a haphazard-looking arrangement with an army of wires engtangling the whole mess.  This is completely normal in the initial phases.  Try to bend the components so as not to touch each other.  If possible, leave some space around each component so that an oscilloscope probe can be fit most anywhere.  
 
 When you are satisfied that a module works, it is possible to replace the long bendy wires with cut-to-length solid wires and cut all component legs to a desired length. This will make a breadboard prototype last a transit and tolerate handling much better.  However, if you're running out of time and it works, don't touch a working circuit.  Prettyfying a module may introduce mistakes and you will be set back.
 
