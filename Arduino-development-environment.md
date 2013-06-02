@@ -39,5 +39,5 @@ There is a nice tutorial on [Arduino webpage](http://arduino.cc/en/Guide/Environ
 6. Now you can compile a Sketch and upload it to the Ell-i board.
 
 
-Prerequisites:
+_**Prerequisites:**_
 1) ant, gcc, git
