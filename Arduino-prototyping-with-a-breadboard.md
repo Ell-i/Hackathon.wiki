@@ -2,7 +2,7 @@
 
 A [breadboard](http://en.wikipedia.org/wiki/Breadboard) is a reusable construction base for prototyping electronics.  It has a number of rows of spring-equipped holes, the holes of each row galvanically connected to each other.  The holes are spaced at the standard 0.1" grid, allowing many standard electronics packages to be directly pushed to the breadboard.  The breadboard may not be electronically suitable for high speed or sensitive measuring, but it is a very rapid prototyping method used within its limits.  
 
-![[Electronics-breadboard.jpg]]
+![A breadboard](Electronics-breadboard.jpg)
 
 Figure 1.  A typical breadboard, with the leads visible
 
@@ -16,7 +16,7 @@ The pattern of a breadboard is usually formed around a cleft at the middle.  Per
 
 In this workshop, we have prepared a number of Arduino Shields that have some soldered sensors and a small piece of breadboard for building the buck converter. Our small breadboard has only the terminal strip blocks (rows of holes) and no buses.
 
-![[Arduino-breadboard.jpg]]
+![An Arduino shield breadboard](Arduino-breadboard.jpg)
 
 Figure 2.  A typical Arduino shield breadboard
 
