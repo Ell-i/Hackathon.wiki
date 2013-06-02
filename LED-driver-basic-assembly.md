@@ -1,5 +1,9 @@
 ![PoE LED driver schematics with low-pass filter highlighted](poe-buck-power-led-driver-annotated.png)
 
+Please note that it may be a good idea to build the circuit gradually, piece-by-piece, and measure the result with an oscilloscope before continuing.  Alternatively, you may want to design and build the circuit first, but then disconnect some components and measure only a partial circuit first.  However, if you are experienced, just go ahead and assemble and test the full circuit.
+
+The reason why it may be better to assemble first a partial circuit is that 48V is already a fairly large voltage, and it is easy to burn components if your connection is not right.  For example, if you connect the Q2 helper N-FET the wrong way, it may either burn or pass continuous current (through its reverse diode), thereby opening the Q1 switching P-FET, in which case the full 48V current may pass continuously through the coil L1 and even the HP-LED or other load, burning one of them.
+
 The circuit can be broken into the following networks, each of which can be one track of a breadboard:
 
 * Positive supply input
