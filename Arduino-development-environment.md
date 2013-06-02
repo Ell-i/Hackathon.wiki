@@ -7,8 +7,9 @@ a) Linux:
 
 Using a terminal, make a folder in your home directory by
 
+```
 mkdir Ell-i/
-
+```
 
 
 
