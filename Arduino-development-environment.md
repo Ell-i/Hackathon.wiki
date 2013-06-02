@@ -34,6 +34,8 @@ There is a nice tutorial on [Arduino webpage](http://arduino.cc/en/Guide/Environ
 1. Just plug in the USB cable. The green VDD LED on the upper right corner should light up.
 2. If it does, then you can connect the Ethernet-cable to your laptop too.  The link LED should light up.
 3. Once the link LED lights up, you should be able to ping the board at 10.0.0.2, provided that you manually configure your Ethernet port on your laptop to the same subnet mask.
+4. Choose Tools>Board>Ell-duino (Serial Cable)
+5. Choose Tools>Serial Port> USB
 
 ###Running a simple program to test it.
 
