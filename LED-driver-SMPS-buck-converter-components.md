@@ -10,6 +10,8 @@ In the example LED driver, the following components are used:
 * 0.1 Ohm or 1.0 Ohm resistor for current measurement
 * 100 kOhm resistor and 100 pF capacitor for the low-pass filter
 
+IMPORTANT!  Note that you also need to pull down the Q2 gate if you are not actively driving it!
+
 ![Preliminary PoE LED driver schematics](poe-buck-power-led-driver.png)
 
 Figure 1.  Preliminary schematics for a Power-over-Ethernet LED driver
