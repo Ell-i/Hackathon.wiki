@@ -55,6 +55,6 @@ The circuit can be broken into the following networks, each of which can be one 
 
 Now that we have analysed the circuit into connection networks we can start assembling the components.
 
-Start with placing the switching P-FET Q1 in the bigger TO-220 package and the helper N-FET Q2 in the smaller TO-98 package.  After these, add the EMC filter capacitor C1, which is a large blue electrolytic capasitor.  Hopefully you have a place for the inductor L1 (black, round) and the shunt resistor Rshunt (white, large).  Now that the biggest components are set, add the rest.  Try to avoid letting component legs touching anything but the breadboard hole.  The legs can be bent and shaped.  Placement of components can be refactored with this in mind.
+Start with placing the switching P-FET Q1 in the bigger TO-220 package and the helper N-FET Q2 in the smaller TO-92 package.  After these, add the EMC filter capacitor C1, which is a large blue electrolytic capasitor.  Hopefully you have a place for the inductor L1 (black, round) and the shunt resistor Rshunt (white, large).  Now that the biggest components are set, add the rest.  Try to avoid letting component legs touching anything but the breadboard hole.  The legs can be bent and shaped.  Placement of components can be refactored with this in mind.
 
 You might want to draw a map of the breadboard section on a graph paper.  It may be a good idea to draw a prettier version of the actual design, to cross check between that the actual breadboard and the net list above do match with each other.
