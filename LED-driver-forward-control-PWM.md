@@ -14,14 +14,14 @@ setup() {
 }
 
 /*
- * Alter the duty periodically from zero to 10% and back
+ * Alter the duty periodically from zero to 5% and back
  */ 
 loop() {
-   for (int i = 0; i < 26; i++) {
+   for (int i = 0; i < 13; i++) {
       analogWrite(PWM, i);
       delay(10);
    }
-   for (int i = 26; i > 0; i--) {
+   for (int i = 13; i > 0; i--) {
       analogWrite(PWM, i);
       delay(10);
    }
