@@ -21,6 +21,7 @@ void loop() {
    }
 }
 ```
+Note that for anything more complicated but driving the LED at a relatively low duty, you most probably need something more complicated.  The ADC readings may be quite noisy, and you may want to design a low-pass filter also at the digital side, into your program code.
 
 ![PoE LED driver schematics with low-pass filter highlighted](poe-buck-power-led-driver-annotated.png)
 
