@@ -27,4 +27,4 @@ Note that for anything more complicated but driving the LED at a relatively low 
 
 Figure 1.  Schematics for a Power-over-Ethernet LED driver, with the low-pass filter highlighted
 
-
+If you have some previous experience in electronics and you manage to get here, the instructors have a few operational amplifiers at hand.  In such a case, you may want to replace the 1 Ohm shunt resistor with a 0.1 Ohm one, and design a better analog low-pass filter with an operational amplifier.  The [low-pass filter wikipedia page](http://en.wikipedia.org/wiki/Low-pass_filter) has some [basic examples](http://en.wikipedia.org/wiki/Low-pass_filter#Active_electronic_realization).
