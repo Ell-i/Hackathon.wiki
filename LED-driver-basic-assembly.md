@@ -51,6 +51,8 @@ The circuit can be broken into the following networks, each of which can be one 
   * R3: pin 2
   * C2: pin 1
 
+**IMPORTANT!**  Remember to add whatever you need to make sure Q2 remains **off** if its gate is not connected to an Arduino pin, or if the Arduino pin is left floating due to a programming mistake.
+
 Now that we have analysed the circuit into connection networks we can start assembling the components.
 
 Start with placing the switching P-FET Q1 in the bigger TO-220 package and the helper N-FET Q2 in the smaller TO-98 package.  After these, add the EMC filter capacitor C1, which is a large blue electrolytic capasitor.  Hopefully you have a place for the inductor L1 (black, round) and the shunt resistor Rshunt (white, large).  Now that the biggest components are set, add the rest.  Try to avoid letting component legs touching anything but the breadboard hole.  The legs can be bent and shaped.  Placement of components can be refactored with this in mind.
