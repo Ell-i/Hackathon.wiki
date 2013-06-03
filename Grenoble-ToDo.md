@@ -32,7 +32,7 @@
 
 ### Wiki
 * [[Arduino Development environment]] -- Kamesh
-* [[Arduino Atmel 8-bit AVR MCUs]] -- Matti
+* **DONE** [[Arduino Atmel 8-bit AVR MCUs]] 
 * **DONE** [[Arduino prototyping with a breadboard]] -- Teemu
 * **DONE** [[Electronics isolation and multi-voltage design]] -- Teemu
 * **DONE** [[Electronics oscilloscope measurements]] -- Teemu
