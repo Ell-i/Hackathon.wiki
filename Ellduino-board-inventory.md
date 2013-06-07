@@ -10,19 +10,19 @@
 
 ## Boards
 
- # | Model  | Serial number  | Location        | Notes
----|--------|----------------|-----------------|------------------------
- 1 | P/T+   | TBD            | Ell-i storage   | RED led at D13
- 2 | P/T-   | TBD            | Ell-i storage   | 
- 3 | P/T-   | TBD            | Ell-i storage   | 
- 4 | P/T-   | TBD            | Ell-i storage   | 
- 5 | P/T-   | TBD            | Ell-i storage   | Transformers missing
- 6 | P/T+-  | TBD            | Ell-i storage   | 
- 7 | P/T+-  | TBD            | Ell-i storage   | 
- 8 | P/T+-  | TBD            | Kamesh          |
- 9 | P/P    | TBD            | Pekka           |
-10 | P/P    | TBD            | Antti           |
-11 | P/P+   | TBD            | Grenoble        |
+ # | Model  | Serial number                     | Location           | Notes
+---|--------|-----------------------------------|--------------------|------------------------
+ 1 | P/T+   | TBD                               | Ell-i storage      | RED led at D13
+ 2 | P/T-   | TBD                               | Ell-i storage      | 
+ 3 | P/T-   | TBD                               | Ell-i storage      | 
+ 4 | P/T-   | TBD                               | Ell-i storage      | 
+ 5 | P/T-   | TBD                               | Ell-i storage      | Transformers missing
+ 6 | P/T+-  | TBD                               | Ell-i storage      | 
+ 7 | P/T+-  | TBD                               | Ell-i storage      | 
+ 8 | P/T+-  | TBD                               | Ell-i storage      |
+ 9 | P/P    | TBD                               | Ell-i storage      |
+10 | P/P    | TBD                               | Antti              |
+11 | P/P+   | 73.0.42.0.16.87.49.80.51.57.54.32 | Turo Keski-Jaskari |
 12 | P/P+   | TBD            | Grenoble        |
 13 | P/P+   | TBD            | Grenoble        |
 14 | P/P+   | TBD            | Grenoble        |
