@@ -22,7 +22,7 @@
  8 | P/T+-  | TBD                               | Ell-i storage      |
  9 | P/P    | TBD                               | Ell-i storage      |
 10 | P/P    | TBD                               | Antti              |
-11 | P/P+   | 73.0.42.0.16.87.49.80.51.57.54.32 | Turo Keski-Jaskari |
+11 | P/P+   | 73.0.42.0.16.87.49.80.51.57.54.32 | Turo Keski-Jaskari | +programming board
 12 | P/P+   | TBD            | Grenoble        |
 13 | P/P+   | TBD            | Grenoble        |
 14 | P/P+   | TBD            | Grenoble        |
