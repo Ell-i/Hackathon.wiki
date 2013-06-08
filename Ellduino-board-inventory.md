@@ -10,29 +10,29 @@
 
 ## Boards
 
- # | Model  | Serial number                     | Location           | Notes
----|--------|-----------------------------------|--------------------|------------------------
- 1 | P/T+   | TBD                               | Ell-i storage      | RED led at D13
- 2 | P/T-   | TBD                               | Ell-i storage      | 
- 3 | P/T-   | TBD                               | Ell-i storage      | 
- 4 | P/T-   | TBD                               | Ell-i storage      | 
- 5 | P/T-   | TBD                               | Ell-i storage      | Transformers missing
- 6 | P/T+-  | TBD                               | Ell-i storage      | 
- 7 | P/T+-  | TBD                               | Ell-i storage      | 
- 8 | P/T+-  | TBD                               | Ell-i storage      |
- 9 | P/P    | TBD                               | Ell-i storage      |
-10 | P/P    | TBD                               | Antti              |
-11 | P/P+   | 73.0.42.0.16.87.49.80.51.57.54.32 | Turo Keski-Jaskari | +programming board
-12 | P/P+   | TBD            | Grenoble        |
-13 | P/P+   | TBD            | Grenoble        |
-14 | P/P+   | TBD            | Grenoble        |
-15 | P/P+   | TBD            | Grenoble        |
-16 | P/P+   | TBD            | Grenoble        |
-17 | P/P+   | TBD            | Grenoble        |
-18 | P/P+   | TBD            | Grenoble        |
-19 | P/P    | TBD            | Senseg          | Waiting for transformer
-20 | P/P    | TBD            | Ell-i storage   | 
-21 | P/P    | TBD            | Ell-i storage   |
+ # | Model  | Serial number                       | Location           | Notes
+---|--------|-------------------------------------|--------------------|------------------------
+ 1 | P/T+   | TBD                                 | Ell-i storage      | RED led at D13
+ 2 | P/T-   | TBD                                 | Ell-i storage      | 
+ 3 | P/T-   | TBD                                 | Ell-i storage      | 
+ 4 | P/T-   | TBD                                 | Ell-i storage      | 
+ 5 | P/T-   | TBD                                 | Ell-i storage      | Transformers missing
+ 6 | P/T+-  | TBD                                 | Ell-i storage      | 
+ 7 | P/T+-  | TBD                                 | Ell-i storage      | 
+ 8 | P/T+-  | TBD                                 | Ell-i storage      |
+ 9 | P/P    | TBD                                 | Ell-i storage      |
+10 | P/P    | TBD                                 | Antti Louko        |
+11 | P/P+   | 73.00.42.00.16.87.49.80.51.57.54.32 | Turo Keski-Jaskari | +programming board
+12 | P/P+   | TBD                                 | Grenoble        |
+13 | P/P+   | TBD                                 | Grenoble        |
+14 | P/P+   | TBD                                 | Grenoble        |
+15 | P/P+   | TBD                                 | Grenoble        |
+16 | P/P+   | TBD                                 | Grenoble        |
+17 | P/P+   | TBD                                 | Grenoble        |
+18 | P/P+   | TBD                                 | Grenoble        |
+19 | P/P    | TBD                                 | Senseg          | Waiting for transformer
+20 | P/P    | TBD                                 | Ell-i storage   | 
+21 | P/P    | TBD                                 | Ell-i storage   |
 22 | P/P    | TBD            | Ell-i storage   |
 23 | P/P    | TBD            | Ell-i storage   |
 24 | P/P    | TBD            | Ell-i storage   |
