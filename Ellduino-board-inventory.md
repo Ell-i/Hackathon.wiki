@@ -23,7 +23,7 @@
  9 | P/P    | TBD                           | Ell-i storage      |
 10 | P/P    | TBD                           | Antti Louko        |
 11 | P/P+   | 7300-4200-1687-4980-5157-5432 | Turo Keski-Jaskari | +programming board
-12 | P/P+   | TBD                           | Pekka Nikander     |
+12 | P/P+   | 4A00-3C00-1057-3150-3339-3620 | Pekka Nikander     |
 13 | P/P+   | TBD                           | Pekka Nikander     |
 14 | P/P+   | TBD                           | Pekka Nikander     |
 15 | P/P+   | TBD                           | Pekka Nikander     |
