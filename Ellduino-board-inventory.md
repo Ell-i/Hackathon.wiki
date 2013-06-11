@@ -23,13 +23,13 @@
  9 | P/P    | TBD                           | Ell-i storage      |
 10 | P/P    | TBD                           | Antti Louko        |
 11 | P/P+   | 2036-3933-5031-5710-002A-0049 | Turo Keski-Jaskari | +programming board
-12 | P/P+   | 2036-3933-5031-5710-003C-004A | Pekka Nikander     | +programming board
+12 | P/P+   | 2036-3933-5031-5710-003C-004A | Teemu Hakala ->Lab | +programming board
 13 | P/P+   | 2036-3933-5031-5710-0026-0049 | Heikki Salminen    | +programming board
-14 | P/P+   | 2036-3933-5031-5710-004D-0049 | Pekka Nikander     |
-15 | P/P+   | 2036-3933-5031-5710-001E-004A | Pekka Nikander     |
+14 | P/P+   | 2036-3933-5031-5710-004D-0049 | Teemu Hakala ->Lab | +programming board
+15 | P/P+   | 2036-3933-5031-5710-001E-004A | Teemu Hakala ->Lab | +programming board
 16 | P/P+   | TBD                           | Kamesh Vaddina     | +programming board
-17 | P/P+   | TBD                           | Ell-i storage      |
-18 | P/P+   | TBD                           | Ell-i storage      |
+17 | P/P+   | 2036-3933-5031-5710-0032-004A | Pekka Nikander     | +programming board
+18 | P/P+   | 2036-3933-5031-5710-0027-004A | Pekka Nikander     |
 19 | P/P    | TBD                           | Senseg             | Waiting for transformer
 20 | P/P    | TBD                           | Ell-i storage      | 
 21 | P/P    | TBD                           | Ell-i storage      |
