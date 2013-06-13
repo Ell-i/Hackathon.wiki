@@ -31,10 +31,10 @@
 17 | P/P+   | 2036-3933-5031-5710-0032-004A | Pekka Nikander     | +programming board
 18 | P/P+   | 2036-3933-5031-5710-0027-004A | Pekka Nikander     |
 19 | P/P    | TBD                           | Senseg             | Waiting for transformer
-20 | P/P+   | 2036-3933-5031-5710-001C-004A | Pekka Nikander->KTH | +programming board 
-21 | P/P+   | 2036-3933-5031-5710-0034-0046 | Pekka Nikander->KTH |
-22 | P/P+   | 2036-3933-5031-5710-001F-0049 | Pekka Nikander->KTH |
-23 | P/P+   | 2036-3933-5031-5710-0039-0038 | Pekka Nikander->KTH |
+20 | P/P+   | 2036-3933-5031-5710-001C-004A | Hannu Tenhunen     | +programming board 
+21 | P/P+   | 2036-3933-5031-5710-0034-0046 | Björn Pehrson      | +programming board
+22 | P/P+   | 2036-3933-5031-5710-001F-0049 | Pasi Liljeberg     |
+23 | P/P+   | 2036-3933-5031-5710-0039-0038 | Pasi Liljeberg     |
 24 | P/P    | TBD                           | Ell-i storage   |
 25 | P/P    | TBD                           | Ell-i storage   |
 26 | P/P    | TBD                           | Ell-i storage   |
