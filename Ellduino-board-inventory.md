@@ -28,8 +28,8 @@
 14 | P/P+   | 2036-3933-5031-5710-004D-0049 | Teemu Hakala ->Lab | +programming board
 15 | P/P+   | 2036-3933-5031-5710-001E-004A | Tapio Berschewski  | +programming board
 16 | P/P+   | TBD                           | Kamesh Vaddina     | +programming board
-17 | P/P+   | 2036-3933-5031-5710-0032-004A | Pekka Nikander     | +programming board
-18 | P/P+   | 2036-3933-5031-5710-0027-004A | Pekka Nikander     |
+17 | P/P+   | 2036-3933-5031-5710-0032-004A | Sami Jokela        | 
+18 | P/P+   | 2036-3933-5031-5710-0027-004A | Jukka Kotkanen     |
 19 | P/P    | TBD                           | Senseg             | Waiting for transformer
 20 | P/P+   | 2036-3933-5031-5710-001C-004A | Hannu Tenhunen     | +programming board 
 21 | P/P+   | 2036-3933-5031-5710-0034-0046 | Björn Pehrson      | +programming board
