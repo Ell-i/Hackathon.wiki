@@ -9,7 +9,7 @@ For the basic level understanding, you have to understand how the STM32F051 micr
 
 ## Source code
 
-The runtime source code is located at the (``hardware/ell-i/stm32``)[https://github.com/Ell-i/Arduino/tree/ell-i/hardware/ell-i/stm32] in the [[Ellduino extension]] [github repository](https://github.com/Ell-i/Arduino).  Currently the runtime supports both the [[Ellduino development board]] and the ST [STM32F0discovery](http://www.st.com/web/catalog/tools/FM116/SC959/SS1532/PF253215) board, the latter with an Ell-duino like pin order.
+The runtime source code is located at the ``hardware/ell-i/stm32`` (https://github.com/Ell-i/Arduino/tree/ell-i/hardware/ell-i/stm32) in the [[Ellduino extension]] [github repository](https://github.com/Ell-i/Arduino).  Currently the runtime supports both the [[Ellduino development board]] and the ST [STM32F0discovery](http://www.st.com/web/catalog/tools/FM116/SC959/SS1532/PF253215) board, the latter with an Ell-duino like pin order.
 
 The source code has been organised in three different directories, similar to the original Arduino source code.  This is maybe silly, and should be reorganised, but we'll see.
 
