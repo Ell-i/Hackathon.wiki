@@ -35,7 +35,7 @@
 21 | P/P+   | 2036-3933-5031-5710-0034-0046 | Björn Pehrson      | +programming board
 22 | P/P+   | 2036-3933-5031-5710-001F-0049 | Pasi Liljeberg     |
 23 | P/P+   | 2036-3933-5031-5710-0039-0038 | Pasi Liljeberg     |
-24 | P/P    | TBD                           | Ell-i storage   |
+24 | P/P    | TBD                           | Juuso Andersin     |
 25 | P/P    | TBD                           | Ell-i storage   |
 26 | P/P    | TBD                           | Ell-i storage   |
 27 | P/P    | TBD                           | Ell-i storage   |
