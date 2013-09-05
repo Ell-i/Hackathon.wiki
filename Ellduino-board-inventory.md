@@ -36,8 +36,8 @@
 22 | P/P+   | 2036-3933-5031-5710-001F-0049 | Pasi Liljeberg     |
 23 | P/P+   | 2036-3933-5031-5710-0039-0038 | Pasi Liljeberg     |
 24 | P/P    | TBD                           | Juuso Andersin     |
-25 | P/P    | TBD                           | Ell-i storage   |
-26 | P/P    | TBD                           | Ell-i storage   |
+25 | P/P    | 2036-3933-5031-5710-0035-0049 | Ell-i storage   |
+26 | P/P    | 2036-3933-5031-5710-0037-0038 | Ell-i storage   |
 27 | P/P    | TBD                           | Ell-i storage   |
 28 | P/P    | TBD                           | Ell-i storage   |
 29 | P/P    | TBD                           | Ell-i storage   |
