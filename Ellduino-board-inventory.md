@@ -26,7 +26,7 @@
 12 | P/P+   | 2036-3933-5031-5710-003C-004A | Taneli Kaivola     | +programming board               | diodeless programming board
 13 | P/P+   | 2036-3933-5031-5710-0026-0049 | Heikki Salminen    | +programming board
 14 | P/P+   | 2036-3933-5031-5710-004D-0049 | Eero Hakala        | +programming board               | + pse
-15 | P/P+   | 2036-3933-5031-5710-001E-004A | Ell-i storage      | +programming board / Tested OK   | + pse
+15 | P/P+   | 2036-3933-5031-5710-001E-004A | Ell-i storage      | Tested OK
 16 | P/P+   | TBD                           | Kamesh Vaddina     | +programming board
 17 | P/P+   | 2036-3933-5031-5710-0032-004A | Sami Jokela        | 
 18 | P/P+   | 2036-3933-5031-5710-0027-004A | Jukka Kotkanen     |
@@ -40,11 +40,11 @@
 26 | P/P    | 2036-3933-5031-5710-0037-0038 | Pekka Nikander     |
 27 | P/P+   | 2036-3933-5031-5710-003B-0038 | Teemu Tunkelo      | +programming board
 28 | P/P    | 2036-3933-5031-5710-0029-0049 | Asif Sardar        | +programming board
-29 | P/P    | TBD                           | Ell-i storage   |
-30 | P/P    | TBD                           | Ell-i storage   |
-31 | P/P    | TBD                           | Ell-i storage   |
-32 | P/P    | TBD                           | Ell-i storage   |
-33 | P/P    | TBD                           | Ell-i storage   |
+29 | P/P+   | 2036-3933-5031-5710-004B-004A | Ell-i storage   | Tested OK
+30 | P/P+   | 2036-3933-5031-5710-0047-0038 | Felix Halcartegaray | +programming board + PoE PSU
+31 | P/P+   | 2036-3933-5031-5710-0021-004B | Ell-i storage   | Tested OK
+32 | P/P+   | 2036-3933-5031-5710-0037-0049 | Ell-i storage   | Tested OK
+33 | P/P+   | 2036-3933-5031-5710-0046-0049 | Ell-i storage   | Tested OK
 34 | P/P    | TBD                           | Ell-i storage   |
 35 | P/P    | TBD                           | Ell-i storage   |
 36 | P/P    | TBD                           | Ell-i storage   |
