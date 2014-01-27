@@ -39,7 +39,7 @@
 25 | P/P    | 2036-3933-5031-5710-0035-0049 | Dmitri Lagutin     | +breadboard programmer
 26 | P/P    | 2036-3933-5031-5710-0037-0038 | Pekka Nikander     |
 27 | P/P+   | 2036-3933-5031-5710-003B-0038 | Teemu Tunkelo      | +programming board
-28 | P/P    | TBD                           | Ell-i storage   |
+28 | P/P    | 2036-3933-5031-5710-0029-0049 | Asif Sardar        | +programming board
 29 | P/P    | TBD                           | Ell-i storage   |
 30 | P/P    | TBD                           | Ell-i storage   |
 31 | P/P    | TBD                           | Ell-i storage   |
