@@ -45,7 +45,7 @@
 31 | P/P+   | 2036-3933-5031-5710-0021-004B | Ell-i storage   | Tested OK
 32 | P/P+   | 2036-3933-5031-5710-0037-0049 | Ell-i storage   | Tested OK
 33 | P/P+   | 2036-3933-5031-5710-0046-0049 | Ell-i storage   | Tested OK
-34 | P/P    | TBD                           | Ell-i storage   |
+34 | P/P+   | 2036-3933-5031-5710-004D-004C | Ell-i storage   | Tested OK / Reported unstable PoE on Hackathon, might not boot sometimes when using PoE
 35 | P/P    | TBD                           | Ell-i storage   |
 36 | P/P    | TBD                           | Ell-i storage   |
 37 | P/P    | TBD                           | Ell-i storage   |
