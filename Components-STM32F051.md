@@ -6,6 +6,7 @@ The [[Ellduino development board]] has the STM32F051 micro controller as its mai
 * [Data sheet](http://www.st.com/st-web-ui/static/active/en/resource/technical/document/datasheet/DM00039193.pdf) (DM00039193.pdf)
 * [Programming manual (PM0215)](http://www.st.com/web/en/resource/technical/document/programming_manual/DM00051352.pdf) (DM00051352.pdf)
 * [Reference manual (RM0091)](http://www.st.com/web/en/resource/technical/document/reference_manual/DM00031936.pdf) (DM00031936.pdf)
+* [Cortex-M0 Technical Reference Manual](http://infocenter.arm.com/help/topic/com.arm.doc.ddi0432c/DDI0432C_cortex_m0_r0p0_trm.pdf) (DDI0432C_cortex_m0_r0p0_trm.pdf)
 
 ## Software information
 
