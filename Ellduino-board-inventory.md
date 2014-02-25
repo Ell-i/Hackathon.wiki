@@ -26,7 +26,7 @@
 12 | P/P+   | 2036-3933-5031-5710-003C-004A | Taneli Kaivola     | +programming board               | diodeless programming board
 13 | P/P+   | 2036-3933-5031-5710-0026-0049 | Heikki Salminen    | +programming board
 14 | P/P+   | 2036-3933-5031-5710-004D-0049 | Eero Hakala        | +programming board               | + pse
-15 | P/P+   | 2036-3933-5031-5710-001E-004A | Ell-i storage      | Tested OK
+15 | P/P+   | 2036-3933-5031-5710-001E-004A | Antti Karttunen    | +programming board
 16 | P/P+   | TBD                           | Kamesh Vaddina     | +programming board
 17 | P/P+   | 2036-3933-5031-5710-0032-004A | Sami Jokela        | 
 18 | P/P+   | 2036-3933-5031-5710-0027-004A | Jukka Kotkanen     |
