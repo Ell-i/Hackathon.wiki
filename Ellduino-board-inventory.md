@@ -40,7 +40,7 @@
 26 | P/P    | 2036-3933-5031-5710-0037-0038 | Pekka Nikander     |
 27 | P/P+   | 2036-3933-5031-5710-003B-0038 | Teemu Tunkelo      | +programming board
 28 | P/P    | 2036-3933-5031-5710-0029-0049 | Asif Sardar        | +programming board
-29 | P/P+   | 2036-3933-5031-5710-004B-004A | Ell-i storage   | BROKEN, most likely at ethernet transformer
+29 | P/P+   | 2036-3933-5031-5710-004B-004A | Antti Tolvanen     | BROKEN, most likely at ethernet transformer
 30 | P/P+   | 2036-3933-5031-5710-0047-0038 | Felix Halcartegaray | +programming board + PoE PSU
 31 | P/P+   | 2036-3933-5031-5710-0021-004B | Ell-i storage   | Tested OK
 32 | P/P+   | 2036-3933-5031-5710-0037-0049 | Ell-i storage   | Tested OK
