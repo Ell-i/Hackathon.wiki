@@ -6,3 +6,5 @@ The Ell-i Ellduino development board has the following main components:
 * [Power-over-Ethernet](http://en.wikipedia.org/wiki/Power_over_Ethernet) interface with a connector to interfacing directly with it.
 * Serial [programming interface](Ellduino-serial-programming-interface), directly usable with an FTDI 3.3V serial cable and [stm32flash](Software-stm32flash).
 * [Arduino Due](http://arduino.cc/en/Main/ArduinoBoardDue) shield-compatible [Expansion headers](Ellduino expansion headers).
+
+![](http://i.imgur.com/uC0b6pXl.jpg)
