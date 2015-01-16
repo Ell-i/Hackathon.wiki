@@ -1,4 +1,4 @@
-==From the Board side:==
+**From the Board side:**
 
 
 git clone -b temp-int-coap-hrtim --single-branch https://github.com/supramaterial/Runtime.git
@@ -12,7 +12,7 @@ sudo st-flash write hardware/stm32f334nucleo/test_CoAP_HRTIM_temp.bin 0x8000000
 
 
 
-==From the demo nodejs side:==
+**From the demo nodejs side:**
 
 
 git clone https://github.com/supramaterial/Demo.git
